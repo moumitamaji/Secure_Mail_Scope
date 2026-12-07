@@ -1,0 +1,6 @@
+live_posture_eda,domain_count
+SPF + DMARC,669
+SPF only,223
+DMARC only,17
+Neither,83
+Unknown (critical DNS error),8

@@ -1,0 +1,2 @@
+variant_1,variant_1_candidate_k,variant_2,variant_2_candidate_k,adjusted_rand_index,interpretation
+standard_preprocessed,8,continuous_clipped_pm3,8,0.5923340902279255,"Higher values indicate more similar partitions; this is a sensitivity comparison, not a stability test."

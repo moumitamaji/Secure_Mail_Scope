@@ -1,0 +1,22 @@
+# SecureMailScope — unified project dependencies
+# Tested against the project's audited Windows environment: Python 3.14.10
+# Exact versions below match the installed environment recorded in project_audit.txt.
+# pip will install transitive dependencies automatically.
+
+# Core data handling and DNS collection
+numpy==2.5.4
+pandas==2.3.3
+requests==2.34.2
+
+# Machine learning, clustering, preprocessing and evaluation
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+
+# Visualisation and dimensionality reduction
+matplotlib==3.11.2
+umap-learn==0.6.0
+
+# Interactive dashboard
+streamlit==1.67.0
+plotly==6.9.0

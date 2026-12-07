@@ -1,0 +1,16 @@
+candidate_a,candidate_b,common_domains,ari_all_labels,note,ari_both_nonnoise,both_nonnoise_domains
+KMeans_standard_k8,KMeans_capped_k8,992,0.5923340902279255,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+KMeans_standard_k8,Ward_standard_k8,992,0.7203257722142038,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+KMeans_standard_k8,Ward_capped_k7,992,0.7170970814074759,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+KMeans_standard_k8,DBSCAN_standard_min10_eps1.8376,992,0.5443882762549558,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.7715510362692872,730.0
+KMeans_standard_k8,DBSCAN_capped_min10_eps1.8322,992,0.5444666592653151,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.7676317498364447,734.0
+KMeans_capped_k8,Ward_standard_k8,992,0.5570254818279836,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+KMeans_capped_k8,Ward_capped_k7,992,0.6286351079524933,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+KMeans_capped_k8,DBSCAN_standard_min10_eps1.8376,992,0.47052798635090165,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.5775129129847393,730.0
+KMeans_capped_k8,DBSCAN_capped_min10_eps1.8322,992,0.4721062112936007,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.5756766544627697,734.0
+Ward_standard_k8,Ward_capped_k7,992,0.8397221435373368,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",,
+Ward_standard_k8,DBSCAN_standard_min10_eps1.8376,992,0.6284186142624155,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.7916345520473114,730.0
+Ward_standard_k8,DBSCAN_capped_min10_eps1.8322,992,0.6252377043450258,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.7853850204320396,734.0
+Ward_capped_k7,DBSCAN_standard_min10_eps1.8376,992,0.641486693211915,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.820445772024784,730.0
+Ward_capped_k7,DBSCAN_capped_min10_eps1.8322,992,0.6397495987411712,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",0.8145833116434096,734.0
+DBSCAN_standard_min10_eps1.8376,DBSCAN_capped_min10_eps1.8322,992,0.9711310823025356,"DBSCAN noise (-1) is treated as a label; ARI is partition agreement, not correctness.",1.0,727.0

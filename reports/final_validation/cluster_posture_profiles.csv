@@ -1,0 +1,75 @@
+candidate,group,group_size,posture,domain_count,within_group_pct
+KMeans_standard_k8,Cluster 1,158,SPF + DMARC,154,97.46835443037975
+KMeans_standard_k8,Cluster 1,158,SPF only,4,2.5316455696202533
+KMeans_standard_k8,Cluster 4,178,SPF + DMARC,118,66.29213483146067
+KMeans_standard_k8,Cluster 4,178,SPF only,60,33.70786516853933
+KMeans_standard_k8,Cluster 0,239,SPF only,151,63.17991631799163
+KMeans_standard_k8,Cluster 0,239,Neither,83,34.72803347280335
+KMeans_standard_k8,Cluster 0,239,SPF + DMARC,5,2.092050209205021
+KMeans_standard_k8,Cluster 2,376,SPF + DMARC,359,95.47872340425532
+KMeans_standard_k8,Cluster 2,376,DMARC only,17,4.5212765957446805
+KMeans_standard_k8,Cluster 3,15,SPF + DMARC,15,100.0
+KMeans_standard_k8,Cluster 6,5,SPF + DMARC,5,100.0
+KMeans_standard_k8,Cluster 7,12,SPF + DMARC,11,91.66666666666667
+KMeans_standard_k8,Cluster 7,12,SPF only,1,8.333333333333334
+KMeans_standard_k8,Cluster 5,9,SPF only,7,77.77777777777777
+KMeans_standard_k8,Cluster 5,9,SPF + DMARC,2,22.22222222222222
+KMeans_capped_k8,Cluster 6,53,SPF + DMARC,52,98.11320754716981
+KMeans_capped_k8,Cluster 6,53,SPF only,1,1.8867924528301887
+KMeans_capped_k8,Cluster 0,59,SPF + DMARC,58,98.30508474576271
+KMeans_capped_k8,Cluster 0,59,SPF only,1,1.694915254237288
+KMeans_capped_k8,Cluster 1,232,SPF only,146,62.93103448275862
+KMeans_capped_k8,Cluster 1,232,Neither,83,35.775862068965516
+KMeans_capped_k8,Cluster 1,232,SPF + DMARC,3,1.293103448275862
+KMeans_capped_k8,Cluster 5,159,SPF + DMARC,154,96.85534591194968
+KMeans_capped_k8,Cluster 5,159,DMARC only,5,3.1446540880503147
+KMeans_capped_k8,Cluster 3,106,SPF + DMARC,103,97.16981132075472
+KMeans_capped_k8,Cluster 3,106,SPF only,3,2.830188679245283
+KMeans_capped_k8,Cluster 2,210,SPF + DMARC,198,94.28571428571429
+KMeans_capped_k8,Cluster 2,210,DMARC only,12,5.714285714285714
+KMeans_capped_k8,Cluster 4,98,SPF + DMARC,98,100.0
+KMeans_capped_k8,Cluster 7,75,SPF only,72,96.0
+KMeans_capped_k8,Cluster 7,75,SPF + DMARC,3,4.0
+Ward_standard_k8,Cluster 0,266,SPF + DMARC,199,74.81203007518798
+Ward_standard_k8,Cluster 0,266,SPF only,67,25.18796992481203
+Ward_standard_k8,Cluster 6,232,SPF only,148,63.793103448275865
+Ward_standard_k8,Cluster 6,232,Neither,83,35.775862068965516
+Ward_standard_k8,Cluster 6,232,SPF + DMARC,1,0.43103448275862066
+Ward_standard_k8,Cluster 1,353,SPF + DMARC,336,95.1841359773371
+Ward_standard_k8,Cluster 1,353,DMARC only,17,4.81586402266289
+Ward_standard_k8,Cluster 3,92,SPF + DMARC,92,100.0
+Ward_standard_k8,Cluster 2,12,SPF + DMARC,12,100.0
+Ward_standard_k8,Cluster 5,16,SPF + DMARC,16,100.0
+Ward_standard_k8,Cluster 4,12,SPF + DMARC,11,91.66666666666667
+Ward_standard_k8,Cluster 4,12,SPF only,1,8.333333333333334
+Ward_standard_k8,Cluster 7,9,SPF only,7,77.77777777777777
+Ward_standard_k8,Cluster 7,9,SPF + DMARC,2,22.22222222222222
+Ward_capped_k7,Cluster 0,45,SPF + DMARC,42,93.33333333333333
+Ward_capped_k7,Cluster 0,45,SPF only,3,6.666666666666667
+Ward_capped_k7,Cluster 1,157,SPF + DMARC,157,100.0
+Ward_capped_k7,Cluster 2,230,SPF only,146,63.47826086956522
+Ward_capped_k7,Cluster 2,230,Neither,83,36.08695652173913
+Ward_capped_k7,Cluster 2,230,SPF + DMARC,1,0.43478260869565216
+Ward_capped_k7,Cluster 3,366,SPF + DMARC,349,95.35519125683061
+Ward_capped_k7,Cluster 3,366,DMARC only,17,4.644808743169399
+Ward_capped_k7,Cluster 4,102,SPF + DMARC,101,99.01960784313725
+Ward_capped_k7,Cluster 4,102,SPF only,1,0.9803921568627451
+Ward_capped_k7,Cluster 5,17,SPF + DMARC,17,100.0
+Ward_capped_k7,Cluster 6,75,SPF only,73,97.33333333333333
+Ward_capped_k7,Cluster 6,75,SPF + DMARC,2,2.6666666666666665
+DBSCAN_standard_min10_eps1.8376,Noise (-1),262,SPF + DMARC,238,90.83969465648855
+DBSCAN_standard_min10_eps1.8376,Noise (-1),262,SPF only,24,9.16030534351145
+DBSCAN_standard_min10_eps1.8376,Cluster 0,228,SPF only,145,63.59649122807018
+DBSCAN_standard_min10_eps1.8376,Cluster 0,228,Neither,83,36.40350877192982
+DBSCAN_standard_min10_eps1.8376,Cluster 1,400,SPF + DMARC,383,95.75
+DBSCAN_standard_min10_eps1.8376,Cluster 1,400,DMARC only,17,4.25
+DBSCAN_standard_min10_eps1.8376,Cluster 2,48,SPF + DMARC,48,100.0
+DBSCAN_standard_min10_eps1.8376,Cluster 3,54,SPF only,54,100.0
+DBSCAN_capped_min10_eps1.8322,Noise (-1),258,SPF + DMARC,235,91.08527131782945
+DBSCAN_capped_min10_eps1.8322,Noise (-1),258,SPF only,23,8.914728682170542
+DBSCAN_capped_min10_eps1.8322,Cluster 0,228,SPF only,145,63.59649122807018
+DBSCAN_capped_min10_eps1.8322,Cluster 0,228,Neither,83,36.40350877192982
+DBSCAN_capped_min10_eps1.8322,Cluster 1,402,SPF + DMARC,385,95.77114427860697
+DBSCAN_capped_min10_eps1.8322,Cluster 1,402,DMARC only,17,4.2288557213930345
+DBSCAN_capped_min10_eps1.8322,Cluster 2,49,SPF + DMARC,49,100.0
+DBSCAN_capped_min10_eps1.8322,Cluster 3,55,SPF only,55,100.0

@@ -1,0 +1,8 @@
+spf_qualifier_class,domain_count
+~all,424
+-all,420
+redirect_no_all,20
+?all,14
+multiple_spf_records,10
+malformed_or_unparsed,3
+no_all_or_redirect,2

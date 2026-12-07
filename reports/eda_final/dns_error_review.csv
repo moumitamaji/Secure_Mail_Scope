@@ -1,0 +1,13 @@
+domain,source_population,source_industry,source_country,dns_query_error_count,dns_critical_error_count,dns_optional_error_count,dns_critical_status,dns_root_txt_outcome,dns_dmarc_txt_outcome,spf_present,dmarc_present
+rciiq.com,StackScan large organisations (August 2026 snapshot),Real Estate,Canada,6,2,4,unknown,dns_error,dns_error,,
+federacionfine.info,StackScan large organisations (August 2026 snapshot),Banking,Spain,6,2,4,unknown,dns_error,dns_error,,
+caretech-uk.com,StackScan large organisations (August 2026 snapshot),Hospital & Health Care,United Kingdom,1,0,1,observed,answer,answer,1.0,1.0
+matrik.edu.my,StackScan large organisations (August 2026 snapshot),Education Management,Malaysia,2,1,1,unknown,dns_error,answer,,1.0
+ecdoe.co.za,StackScan large organisations (August 2026 snapshot),Education Management,South Africa,4,1,3,unknown,answer,dns_error,1.0,
+colsanitas.com,StackScan large organisations (August 2026 snapshot),Hospital & Health Care,Colombia,1,1,0,unknown,dns_error,answer,,1.0
+allstate.com,StackScan large organisations (August 2026 snapshot),Insurance,United States,1,0,1,observed,answer,answer,1.0,1.0
+amarschools.com,StackScan large organisations (August 2026 snapshot),Higher Education,United States,6,2,4,unknown,dns_error,dns_error,,
+alfransi.com.sa,Tranco general web-domain cohort,,,3,0,3,observed,answer,answer,1.0,1.0
+1xbet-asji.top,Tranco general web-domain cohort,,,6,2,4,unknown,dns_error,dns_error,,
+01host.ru,Tranco general web-domain cohort,,,6,2,4,unknown,dns_error,dns_error,,
+witn.com,Tranco general web-domain cohort,,,3,0,3,observed,answer,answer,1.0,1.0

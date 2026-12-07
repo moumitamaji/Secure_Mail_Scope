@@ -1,0 +1,5 @@
+posture_group,domains
+SPF + DMARC,14
+SPF only,8
+DMARC only,2
+Unknown (DNS error),1

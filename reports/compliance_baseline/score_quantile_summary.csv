@@ -1,0 +1,5 @@
+quantile_band,domain_count,share_pct,score_min,score_max,threshold_q25,threshold_q50,threshold_q75
+Q1 - lowest score,314,31.65,0.0,40.0,40.0,68.0,88.0
+Q2 - lower-middle,201,20.26,43.0,68.0,40.0,68.0,88.0
+Q3 - upper-middle,254,25.6,68.5,88.0,40.0,68.0,88.0
+Q4 - highest score,223,22.48,88.5,100.0,40.0,68.0,88.0

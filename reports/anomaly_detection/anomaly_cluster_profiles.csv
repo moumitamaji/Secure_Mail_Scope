@@ -1,0 +1,79 @@
+anomaly_model,threshold_pct,cluster_algorithm,cluster_label,domains_in_cluster,flagged_domains,flagged_share_pct
+Isolation Forest,5,K-Means,0.0,239,5,2.092
+Isolation Forest,5,K-Means,1.0,158,8,5.063
+Isolation Forest,5,K-Means,2.0,376,14,3.723
+Isolation Forest,5,K-Means,3.0,15,2,13.333
+Isolation Forest,5,K-Means,4.0,178,18,10.112
+Isolation Forest,5,K-Means,5.0,9,0,0.0
+Isolation Forest,5,K-Means,6.0,5,0,0.0
+Isolation Forest,5,K-Means,7.0,12,3,25.0
+Isolation Forest,10,K-Means,0.0,239,5,2.092
+Isolation Forest,10,K-Means,1.0,158,18,11.392
+Isolation Forest,10,K-Means,2.0,376,19,5.053
+Isolation Forest,10,K-Means,3.0,15,9,60.0
+Isolation Forest,10,K-Means,4.0,178,39,21.91
+Isolation Forest,10,K-Means,5.0,9,2,22.222
+Isolation Forest,10,K-Means,6.0,5,3,60.0
+Isolation Forest,10,K-Means,7.0,12,5,41.667
+Isolation Forest,15,K-Means,0.0,239,5,2.092
+Isolation Forest,15,K-Means,1.0,158,31,19.62
+Isolation Forest,15,K-Means,2.0,376,37,9.84
+Isolation Forest,15,K-Means,3.0,15,12,80.0
+Isolation Forest,15,K-Means,4.0,178,50,28.09
+Isolation Forest,15,K-Means,5.0,9,4,44.444
+Isolation Forest,15,K-Means,6.0,5,4,80.0
+Isolation Forest,15,K-Means,7.0,12,6,50.0
+LOF,5,K-Means,0.0,239,1,0.418
+LOF,5,K-Means,1.0,158,5,3.165
+LOF,5,K-Means,2.0,376,1,0.266
+LOF,5,K-Means,3.0,15,15,100.0
+LOF,5,K-Means,4.0,178,2,1.124
+LOF,5,K-Means,5.0,9,9,100.0
+LOF,5,K-Means,6.0,5,5,100.0
+LOF,5,K-Means,7.0,12,12,100.0
+LOF,10,K-Means,0.0,239,21,8.787
+LOF,10,K-Means,1.0,158,14,8.861
+LOF,10,K-Means,2.0,376,12,3.191
+LOF,10,K-Means,3.0,15,15,100.0
+LOF,10,K-Means,4.0,178,12,6.742
+LOF,10,K-Means,5.0,9,9,100.0
+LOF,10,K-Means,6.0,5,5,100.0
+LOF,10,K-Means,7.0,12,12,100.0
+LOF,15,K-Means,0.0,239,23,9.623
+LOF,15,K-Means,1.0,158,29,18.354
+LOF,15,K-Means,2.0,376,36,9.574
+LOF,15,K-Means,3.0,15,15,100.0
+LOF,15,K-Means,4.0,178,20,11.236
+LOF,15,K-Means,5.0,9,9,100.0
+LOF,15,K-Means,6.0,5,5,100.0
+LOF,15,K-Means,7.0,12,12,100.0
+Isolation Forest,5,DBSCAN,-1.0,262,49,18.702
+Isolation Forest,5,DBSCAN,0.0,228,0,0.0
+Isolation Forest,5,DBSCAN,1.0,400,1,0.25
+Isolation Forest,5,DBSCAN,2.0,48,0,0.0
+Isolation Forest,5,DBSCAN,3.0,54,0,0.0
+Isolation Forest,10,DBSCAN,-1.0,262,97,37.023
+Isolation Forest,10,DBSCAN,0.0,228,0,0.0
+Isolation Forest,10,DBSCAN,1.0,400,1,0.25
+Isolation Forest,10,DBSCAN,2.0,48,2,4.167
+Isolation Forest,10,DBSCAN,3.0,54,0,0.0
+Isolation Forest,15,DBSCAN,-1.0,262,134,51.145
+Isolation Forest,15,DBSCAN,0.0,228,0,0.0
+Isolation Forest,15,DBSCAN,1.0,400,9,2.25
+Isolation Forest,15,DBSCAN,2.0,48,3,6.25
+Isolation Forest,15,DBSCAN,3.0,54,3,5.556
+LOF,5,DBSCAN,-1.0,262,49,18.702
+LOF,5,DBSCAN,0.0,228,1,0.439
+LOF,5,DBSCAN,1.0,400,0,0.0
+LOF,5,DBSCAN,2.0,48,0,0.0
+LOF,5,DBSCAN,3.0,54,0,0.0
+LOF,10,DBSCAN,-1.0,262,90,34.351
+LOF,10,DBSCAN,0.0,228,10,4.386
+LOF,10,DBSCAN,1.0,400,0,0.0
+LOF,10,DBSCAN,2.0,48,0,0.0
+LOF,10,DBSCAN,3.0,54,0,0.0
+LOF,15,DBSCAN,-1.0,262,133,50.763
+LOF,15,DBSCAN,0.0,228,12,5.263
+LOF,15,DBSCAN,1.0,400,3,0.75
+LOF,15,DBSCAN,2.0,48,0,0.0
+LOF,15,DBSCAN,3.0,54,1,1.852

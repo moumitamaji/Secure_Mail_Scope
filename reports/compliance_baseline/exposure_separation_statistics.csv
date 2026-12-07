@@ -1,0 +1,4 @@
+candidate,domains_compared,groups_including_noise_if_any,median_score_range,between_group_eta_squared,kruskal_wallis_H,kruskal_wallis_p_value,quantile_vs_group_cramers_v,quantile_vs_group_chi_square_p_value,note
+K-Means standard k=8,992,8,58.0,0.6151,507.4878,1.9684300309944697e-105,0.5156,7.165353541689882e-154,Exploratory separation of the custom baseline score; not independent ground-truth validation.
+Ward standard k=8,992,8,58.0,0.6141,501.7463,3.3772205969430666e-104,0.5049,5.021810465791079e-147,Exploratory separation of the custom baseline score; not independent ground-truth validation.
+DBSCAN standard,992,5,48.0,0.6982,593.9571,3.1480634405470372e-127,0.5729,1.7412183307786508e-201,Exploratory separation of the custom baseline score; not independent ground-truth validation.

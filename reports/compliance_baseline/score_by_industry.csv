@@ -1,0 +1,21 @@
+industry,domain_count,mean_score,median_score,q1_share_pct,q4_share_pct
+Automotive,40,70.72,75.0,22.5,32.5
+Banking,39,87.0,90.0,5.13,58.97
+Computer Software,40,60.52,65.0,35.0,30.0
+Construction,40,65.09,70.5,32.5,17.5
+Consumer Goods,40,67.35,68.0,25.0,17.5
+Education Management,38,66.89,65.0,21.05,13.16
+Electrical/Electronic Manufacturing,40,75.97,84.0,15.0,30.0
+Financial Services,40,68.44,76.5,27.5,27.5
+Food & Beverages,40,70.69,75.0,17.5,22.5
+Government Administration,40,72.53,73.0,22.5,30.0
+Higher Education,39,63.91,68.0,28.21,12.82
+Hospital & Health Care,39,73.13,83.0,20.51,38.46
+Hospitality,40,72.42,80.0,17.5,35.0
+Information Technology and Services,40,69.21,73.0,20.0,20.0
+Insurance,40,78.67,90.0,10.0,55.0
+Logistics and Supply Chain,40,71.92,74.0,20.0,25.0
+Non-Profit Organization Management,40,53.85,60.0,42.5,7.5
+Oil & Energy,40,66.2,68.0,25.0,25.0
+Real Estate,39,59.67,60.0,41.03,12.82
+Retail,40,70.85,75.5,22.5,25.0

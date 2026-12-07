@@ -1,0 +1,4 @@
+threshold_pct,intersection_count,union_count,jaccard_overlap,if_only_count,lof_only_count,neither_count,flag_agreement_pct
+5,9,91,0.0989,41,41,901,91.734
+10,47,153,0.30719,53,53,839,89.315
+15,83,215,0.38605,66,66,777,86.694

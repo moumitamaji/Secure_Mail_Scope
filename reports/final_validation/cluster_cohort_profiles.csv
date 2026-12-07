@@ -1,0 +1,284 @@
+candidate,group,metadata,category,domain_count,within_group_pct
+KMeans_standard_k8,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),145,91.77215189873418
+KMeans_standard_k8,Cluster 1,source_population,Tranco general web-domain cohort,13,8.227848101265822
+KMeans_standard_k8,Cluster 1,source_industry_top5,Retail,14,8.860759493670885
+KMeans_standard_k8,Cluster 1,source_industry_top5,Hospitality,13,8.227848101265822
+KMeans_standard_k8,Cluster 1,source_industry_top5,Hospital & Health Care,10,6.329113924050633
+KMeans_standard_k8,Cluster 1,source_industry_top5,Education Management,10,6.329113924050633
+KMeans_standard_k8,Cluster 1,source_industry_top5,Information Technology and Services,10,6.329113924050633
+KMeans_standard_k8,Cluster 4,source_population,StackScan large organisations (August 2026 snapshot),141,79.21348314606742
+KMeans_standard_k8,Cluster 4,source_population,Tranco general web-domain cohort,37,20.786516853932586
+KMeans_standard_k8,Cluster 4,source_industry_top5,Higher Education,16,8.98876404494382
+KMeans_standard_k8,Cluster 4,source_industry_top5,Non-Profit Organization Management,12,6.741573033707865
+KMeans_standard_k8,Cluster 4,source_industry_top5,Consumer Goods,11,6.179775280898877
+KMeans_standard_k8,Cluster 4,source_industry_top5,Government Administration,11,6.179775280898877
+KMeans_standard_k8,Cluster 4,source_industry_top5,Oil & Energy,11,6.179775280898877
+KMeans_standard_k8,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),136,56.90376569037657
+KMeans_standard_k8,Cluster 0,source_population,Tranco general web-domain cohort,103,43.09623430962343
+KMeans_standard_k8,Cluster 0,source_industry_top5,Non-Profit Organization Management,12,5.02092050209205
+KMeans_standard_k8,Cluster 0,source_industry_top5,Real Estate,12,5.02092050209205
+KMeans_standard_k8,Cluster 0,source_industry_top5,Computer Software,11,4.602510460251046
+KMeans_standard_k8,Cluster 0,source_industry_top5,Financial Services,10,4.184100418410042
+KMeans_standard_k8,Cluster 0,source_industry_top5,Oil & Energy,9,3.7656903765690375
+KMeans_standard_k8,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),340,90.42553191489361
+KMeans_standard_k8,Cluster 2,source_population,Tranco general web-domain cohort,36,9.574468085106384
+KMeans_standard_k8,Cluster 2,source_industry_top5,Insurance,28,7.446808510638298
+KMeans_standard_k8,Cluster 2,source_industry_top5,Electrical/Electronic Manufacturing,24,6.382978723404255
+KMeans_standard_k8,Cluster 2,source_industry_top5,Logistics and Supply Chain,21,5.585106382978723
+KMeans_standard_k8,Cluster 2,source_industry_top5,Banking,21,5.585106382978723
+KMeans_standard_k8,Cluster 2,source_industry_top5,Automotive,20,5.319148936170213
+KMeans_standard_k8,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),12,80.0
+KMeans_standard_k8,Cluster 3,source_population,Tranco general web-domain cohort,3,20.0
+KMeans_standard_k8,Cluster 3,source_industry_top5,Government Administration,3,20.0
+KMeans_standard_k8,Cluster 3,source_industry_top5,Information Technology and Services,2,13.333333333333334
+KMeans_standard_k8,Cluster 3,source_industry_top5,Construction,1,6.666666666666667
+KMeans_standard_k8,Cluster 3,source_industry_top5,Higher Education,1,6.666666666666667
+KMeans_standard_k8,Cluster 3,source_industry_top5,Food & Beverages,1,6.666666666666667
+KMeans_standard_k8,Cluster 6,source_population,StackScan large organisations (August 2026 snapshot),3,60.0
+KMeans_standard_k8,Cluster 6,source_population,Tranco general web-domain cohort,2,40.0
+KMeans_standard_k8,Cluster 6,source_industry_top5,Banking,1,20.0
+KMeans_standard_k8,Cluster 6,source_industry_top5,Non-Profit Organization Management,1,20.0
+KMeans_standard_k8,Cluster 6,source_industry_top5,Higher Education,1,20.0
+KMeans_standard_k8,Cluster 7,source_population,StackScan large organisations (August 2026 snapshot),12,100.0
+KMeans_standard_k8,Cluster 7,source_industry_top5,Computer Software,2,16.666666666666668
+KMeans_standard_k8,Cluster 7,source_industry_top5,Banking,2,16.666666666666668
+KMeans_standard_k8,Cluster 7,source_industry_top5,Financial Services,2,16.666666666666668
+KMeans_standard_k8,Cluster 7,source_industry_top5,Insurance,1,8.333333333333334
+KMeans_standard_k8,Cluster 7,source_industry_top5,Oil & Energy,1,8.333333333333334
+KMeans_standard_k8,Cluster 5,source_population,StackScan large organisations (August 2026 snapshot),5,55.55555555555556
+KMeans_standard_k8,Cluster 5,source_population,Tranco general web-domain cohort,4,44.44444444444444
+KMeans_standard_k8,Cluster 5,source_industry_top5,Real Estate,1,11.11111111111111
+KMeans_standard_k8,Cluster 5,source_industry_top5,Food & Beverages,1,11.11111111111111
+KMeans_standard_k8,Cluster 5,source_industry_top5,Consumer Goods,1,11.11111111111111
+KMeans_standard_k8,Cluster 5,source_industry_top5,Education Management,1,11.11111111111111
+KMeans_standard_k8,Cluster 5,source_industry_top5,Construction,1,11.11111111111111
+KMeans_capped_k8,Cluster 6,source_population,StackScan large organisations (August 2026 snapshot),45,84.90566037735849
+KMeans_capped_k8,Cluster 6,source_population,Tranco general web-domain cohort,8,15.09433962264151
+KMeans_capped_k8,Cluster 6,source_industry_top5,Hospital & Health Care,4,7.547169811320755
+KMeans_capped_k8,Cluster 6,source_industry_top5,Retail,4,7.547169811320755
+KMeans_capped_k8,Cluster 6,source_industry_top5,Government Administration,4,7.547169811320755
+KMeans_capped_k8,Cluster 6,source_industry_top5,Electrical/Electronic Manufacturing,3,5.660377358490566
+KMeans_capped_k8,Cluster 6,source_industry_top5,Education Management,3,5.660377358490566
+KMeans_capped_k8,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),53,89.83050847457628
+KMeans_capped_k8,Cluster 0,source_population,Tranco general web-domain cohort,6,10.169491525423728
+KMeans_capped_k8,Cluster 0,source_industry_top5,Banking,7,11.864406779661017
+KMeans_capped_k8,Cluster 0,source_industry_top5,Oil & Energy,6,10.169491525423728
+KMeans_capped_k8,Cluster 0,source_industry_top5,Government Administration,5,8.474576271186441
+KMeans_capped_k8,Cluster 0,source_industry_top5,Food & Beverages,4,6.779661016949152
+KMeans_capped_k8,Cluster 0,source_industry_top5,Consumer Goods,3,5.084745762711864
+KMeans_capped_k8,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),129,55.60344827586207
+KMeans_capped_k8,Cluster 1,source_population,Tranco general web-domain cohort,103,44.39655172413793
+KMeans_capped_k8,Cluster 1,source_industry_top5,Non-Profit Organization Management,12,5.172413793103448
+KMeans_capped_k8,Cluster 1,source_industry_top5,Real Estate,12,5.172413793103448
+KMeans_capped_k8,Cluster 1,source_industry_top5,Computer Software,10,4.310344827586207
+KMeans_capped_k8,Cluster 1,source_industry_top5,Financial Services,10,4.310344827586207
+KMeans_capped_k8,Cluster 1,source_industry_top5,Oil & Energy,8,3.4482758620689653
+KMeans_capped_k8,Cluster 5,source_population,StackScan large organisations (August 2026 snapshot),153,96.22641509433963
+KMeans_capped_k8,Cluster 5,source_population,Tranco general web-domain cohort,6,3.7735849056603774
+KMeans_capped_k8,Cluster 5,source_industry_top5,Electrical/Electronic Manufacturing,13,8.176100628930818
+KMeans_capped_k8,Cluster 5,source_industry_top5,Banking,12,7.547169811320755
+KMeans_capped_k8,Cluster 5,source_industry_top5,Food & Beverages,11,6.918238993710692
+KMeans_capped_k8,Cluster 5,source_industry_top5,Construction,11,6.918238993710692
+KMeans_capped_k8,Cluster 5,source_industry_top5,Logistics and Supply Chain,11,6.918238993710692
+KMeans_capped_k8,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),101,95.28301886792453
+KMeans_capped_k8,Cluster 3,source_population,Tranco general web-domain cohort,5,4.716981132075472
+KMeans_capped_k8,Cluster 3,source_industry_top5,Hospitality,11,10.377358490566039
+KMeans_capped_k8,Cluster 3,source_industry_top5,Retail,11,10.377358490566039
+KMeans_capped_k8,Cluster 3,source_industry_top5,Information Technology and Services,8,7.547169811320755
+KMeans_capped_k8,Cluster 3,source_industry_top5,Education Management,7,6.60377358490566
+KMeans_capped_k8,Cluster 3,source_industry_top5,Logistics and Supply Chain,7,6.60377358490566
+KMeans_capped_k8,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),180,85.71428571428571
+KMeans_capped_k8,Cluster 2,source_population,Tranco general web-domain cohort,30,14.285714285714286
+KMeans_capped_k8,Cluster 2,source_industry_top5,Insurance,18,8.571428571428571
+KMeans_capped_k8,Cluster 2,source_industry_top5,Automotive,15,7.142857142857143
+KMeans_capped_k8,Cluster 2,source_industry_top5,Information Technology and Services,15,7.142857142857143
+KMeans_capped_k8,Cluster 2,source_industry_top5,Education Management,12,5.714285714285714
+KMeans_capped_k8,Cluster 2,source_industry_top5,Non-Profit Organization Management,11,5.238095238095238
+KMeans_capped_k8,Cluster 4,source_population,StackScan large organisations (August 2026 snapshot),79,80.61224489795919
+KMeans_capped_k8,Cluster 4,source_population,Tranco general web-domain cohort,19,19.387755102040817
+KMeans_capped_k8,Cluster 4,source_industry_top5,Non-Profit Organization Management,7,7.142857142857143
+KMeans_capped_k8,Cluster 4,source_industry_top5,Consumer Goods,7,7.142857142857143
+KMeans_capped_k8,Cluster 4,source_industry_top5,Higher Education,6,6.122448979591836
+KMeans_capped_k8,Cluster 4,source_industry_top5,Government Administration,6,6.122448979591836
+KMeans_capped_k8,Cluster 4,source_industry_top5,Financial Services,5,5.1020408163265305
+KMeans_capped_k8,Cluster 7,source_population,StackScan large organisations (August 2026 snapshot),54,72.0
+KMeans_capped_k8,Cluster 7,source_population,Tranco general web-domain cohort,21,28.0
+KMeans_capped_k8,Cluster 7,source_industry_top5,Higher Education,7,9.333333333333334
+KMeans_capped_k8,Cluster 7,source_industry_top5,Education Management,6,8.0
+KMeans_capped_k8,Cluster 7,source_industry_top5,Non-Profit Organization Management,5,6.666666666666667
+KMeans_capped_k8,Cluster 7,source_industry_top5,Construction,4,5.333333333333333
+KMeans_capped_k8,Cluster 7,source_industry_top5,Hospital & Health Care,4,5.333333333333333
+Ward_standard_k8,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),220,82.70676691729324
+Ward_standard_k8,Cluster 0,source_population,Tranco general web-domain cohort,46,17.293233082706767
+Ward_standard_k8,Cluster 0,source_industry_top5,Higher Education,19,7.142857142857143
+Ward_standard_k8,Cluster 0,source_industry_top5,Government Administration,17,6.390977443609023
+Ward_standard_k8,Cluster 0,source_industry_top5,Hospital & Health Care,15,5.639097744360902
+Ward_standard_k8,Cluster 0,source_industry_top5,Oil & Energy,15,5.639097744360902
+Ward_standard_k8,Cluster 0,source_industry_top5,Banking,14,5.2631578947368425
+Ward_standard_k8,Cluster 6,source_population,StackScan large organisations (August 2026 snapshot),130,56.03448275862069
+Ward_standard_k8,Cluster 6,source_population,Tranco general web-domain cohort,102,43.96551724137931
+Ward_standard_k8,Cluster 6,source_industry_top5,Non-Profit Organization Management,12,5.172413793103448
+Ward_standard_k8,Cluster 6,source_industry_top5,Real Estate,12,5.172413793103448
+Ward_standard_k8,Cluster 6,source_industry_top5,Computer Software,10,4.310344827586207
+Ward_standard_k8,Cluster 6,source_industry_top5,Financial Services,10,4.310344827586207
+Ward_standard_k8,Cluster 6,source_industry_top5,Information Technology and Services,8,3.4482758620689653
+Ward_standard_k8,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),320,90.65155807365439
+Ward_standard_k8,Cluster 1,source_population,Tranco general web-domain cohort,33,9.34844192634561
+Ward_standard_k8,Cluster 1,source_industry_top5,Insurance,27,7.648725212464589
+Ward_standard_k8,Cluster 1,source_industry_top5,Electrical/Electronic Manufacturing,23,6.515580736543909
+Ward_standard_k8,Cluster 1,source_industry_top5,Logistics and Supply Chain,21,5.949008498583569
+Ward_standard_k8,Cluster 1,source_industry_top5,Information Technology and Services,20,5.665722379603399
+Ward_standard_k8,Cluster 1,source_industry_top5,Education Management,18,5.09915014164306
+Ward_standard_k8,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),84,91.30434782608695
+Ward_standard_k8,Cluster 3,source_population,Tranco general web-domain cohort,8,8.695652173913043
+Ward_standard_k8,Cluster 3,source_industry_top5,Hospitality,9,9.782608695652174
+Ward_standard_k8,Cluster 3,source_industry_top5,Retail,8,8.695652173913043
+Ward_standard_k8,Cluster 3,source_industry_top5,Education Management,5,5.434782608695652
+Ward_standard_k8,Cluster 3,source_industry_top5,Government Administration,5,5.434782608695652
+Ward_standard_k8,Cluster 3,source_industry_top5,Food & Beverages,5,5.434782608695652
+Ward_standard_k8,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),10,83.33333333333333
+Ward_standard_k8,Cluster 2,source_population,Tranco general web-domain cohort,2,16.666666666666668
+Ward_standard_k8,Cluster 2,source_industry_top5,Higher Education,2,16.666666666666668
+Ward_standard_k8,Cluster 2,source_industry_top5,Consumer Goods,2,16.666666666666668
+Ward_standard_k8,Cluster 2,source_industry_top5,Banking,1,8.333333333333334
+Ward_standard_k8,Cluster 2,source_industry_top5,Insurance,1,8.333333333333334
+Ward_standard_k8,Cluster 2,source_industry_top5,Logistics and Supply Chain,1,8.333333333333334
+Ward_standard_k8,Cluster 5,source_population,StackScan large organisations (August 2026 snapshot),13,81.25
+Ward_standard_k8,Cluster 5,source_population,Tranco general web-domain cohort,3,18.75
+Ward_standard_k8,Cluster 5,source_industry_top5,Government Administration,3,18.75
+Ward_standard_k8,Cluster 5,source_industry_top5,Information Technology and Services,2,12.5
+Ward_standard_k8,Cluster 5,source_industry_top5,Construction,1,6.25
+Ward_standard_k8,Cluster 5,source_industry_top5,Food & Beverages,1,6.25
+Ward_standard_k8,Cluster 5,source_industry_top5,Education Management,1,6.25
+Ward_standard_k8,Cluster 4,source_population,StackScan large organisations (August 2026 snapshot),12,100.0
+Ward_standard_k8,Cluster 4,source_industry_top5,Computer Software,2,16.666666666666668
+Ward_standard_k8,Cluster 4,source_industry_top5,Banking,2,16.666666666666668
+Ward_standard_k8,Cluster 4,source_industry_top5,Financial Services,2,16.666666666666668
+Ward_standard_k8,Cluster 4,source_industry_top5,Insurance,1,8.333333333333334
+Ward_standard_k8,Cluster 4,source_industry_top5,Oil & Energy,1,8.333333333333334
+Ward_standard_k8,Cluster 7,source_population,StackScan large organisations (August 2026 snapshot),5,55.55555555555556
+Ward_standard_k8,Cluster 7,source_population,Tranco general web-domain cohort,4,44.44444444444444
+Ward_standard_k8,Cluster 7,source_industry_top5,Real Estate,1,11.11111111111111
+Ward_standard_k8,Cluster 7,source_industry_top5,Food & Beverages,1,11.11111111111111
+Ward_standard_k8,Cluster 7,source_industry_top5,Consumer Goods,1,11.11111111111111
+Ward_standard_k8,Cluster 7,source_industry_top5,Education Management,1,11.11111111111111
+Ward_standard_k8,Cluster 7,source_industry_top5,Construction,1,11.11111111111111
+Ward_capped_k7,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),39,86.66666666666667
+Ward_capped_k7,Cluster 0,source_population,Tranco general web-domain cohort,6,13.333333333333334
+Ward_capped_k7,Cluster 0,source_industry_top5,Hospital & Health Care,5,11.11111111111111
+Ward_capped_k7,Cluster 0,source_industry_top5,Government Administration,5,11.11111111111111
+Ward_capped_k7,Cluster 0,source_industry_top5,Hospitality,3,6.666666666666667
+Ward_capped_k7,Cluster 0,source_industry_top5,Non-Profit Organization Management,3,6.666666666666667
+Ward_capped_k7,Cluster 0,source_industry_top5,Automotive,3,6.666666666666667
+Ward_capped_k7,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),133,84.71337579617834
+Ward_capped_k7,Cluster 1,source_population,Tranco general web-domain cohort,24,15.286624203821656
+Ward_capped_k7,Cluster 1,source_industry_top5,Oil & Energy,12,7.643312101910828
+Ward_capped_k7,Cluster 1,source_industry_top5,Banking,11,7.006369426751593
+Ward_capped_k7,Cluster 1,source_industry_top5,Government Administration,10,6.369426751592357
+Ward_capped_k7,Cluster 1,source_industry_top5,Higher Education,9,5.732484076433121
+Ward_capped_k7,Cluster 1,source_industry_top5,Consumer Goods,9,5.732484076433121
+Ward_capped_k7,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),128,55.65217391304348
+Ward_capped_k7,Cluster 2,source_population,Tranco general web-domain cohort,102,44.34782608695652
+Ward_capped_k7,Cluster 2,source_industry_top5,Real Estate,12,5.217391304347826
+Ward_capped_k7,Cluster 2,source_industry_top5,Non-Profit Organization Management,11,4.782608695652174
+Ward_capped_k7,Cluster 2,source_industry_top5,Computer Software,10,4.3478260869565215
+Ward_capped_k7,Cluster 2,source_industry_top5,Financial Services,10,4.3478260869565215
+Ward_capped_k7,Cluster 2,source_industry_top5,Information Technology and Services,8,3.4782608695652173
+Ward_capped_k7,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),331,90.43715846994536
+Ward_capped_k7,Cluster 3,source_population,Tranco general web-domain cohort,35,9.562841530054644
+Ward_capped_k7,Cluster 3,source_industry_top5,Insurance,27,7.377049180327869
+Ward_capped_k7,Cluster 3,source_industry_top5,Electrical/Electronic Manufacturing,25,6.830601092896175
+Ward_capped_k7,Cluster 3,source_industry_top5,Logistics and Supply Chain,22,6.0109289617486334
+Ward_capped_k7,Cluster 3,source_industry_top5,Information Technology and Services,21,5.737704918032787
+Ward_capped_k7,Cluster 3,source_industry_top5,Education Management,18,4.918032786885246
+Ward_capped_k7,Cluster 4,source_population,StackScan large organisations (August 2026 snapshot),96,94.11764705882354
+Ward_capped_k7,Cluster 4,source_population,Tranco general web-domain cohort,6,5.882352941176471
+Ward_capped_k7,Cluster 4,source_industry_top5,Retail,9,8.823529411764707
+Ward_capped_k7,Cluster 4,source_industry_top5,Hospitality,9,8.823529411764707
+Ward_capped_k7,Cluster 4,source_industry_top5,Banking,8,7.8431372549019605
+Ward_capped_k7,Cluster 4,source_industry_top5,Consumer Goods,6,5.882352941176471
+Ward_capped_k7,Cluster 4,source_industry_top5,Oil & Energy,5,4.901960784313726
+Ward_capped_k7,Cluster 5,source_population,StackScan large organisations (August 2026 snapshot),14,82.3529411764706
+Ward_capped_k7,Cluster 5,source_population,Tranco general web-domain cohort,3,17.647058823529413
+Ward_capped_k7,Cluster 5,source_industry_top5,Government Administration,3,17.647058823529413
+Ward_capped_k7,Cluster 5,source_industry_top5,Food & Beverages,2,11.764705882352942
+Ward_capped_k7,Cluster 5,source_industry_top5,Information Technology and Services,2,11.764705882352942
+Ward_capped_k7,Cluster 5,source_industry_top5,Construction,1,5.882352941176471
+Ward_capped_k7,Cluster 5,source_industry_top5,Education Management,1,5.882352941176471
+Ward_capped_k7,Cluster 6,source_population,StackScan large organisations (August 2026 snapshot),53,70.66666666666667
+Ward_capped_k7,Cluster 6,source_population,Tranco general web-domain cohort,22,29.333333333333332
+Ward_capped_k7,Cluster 6,source_industry_top5,Higher Education,7,9.333333333333334
+Ward_capped_k7,Cluster 6,source_industry_top5,Education Management,6,8.0
+Ward_capped_k7,Cluster 6,source_industry_top5,Non-Profit Organization Management,5,6.666666666666667
+Ward_capped_k7,Cluster 6,source_industry_top5,Hospital & Health Care,4,5.333333333333333
+Ward_capped_k7,Cluster 6,source_industry_top5,Construction,4,5.333333333333333
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_population,StackScan large organisations (August 2026 snapshot),231,88.16793893129771
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_population,Tranco general web-domain cohort,31,11.83206106870229
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_industry_top5,Government Administration,19,7.251908396946565
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_industry_top5,Banking,17,6.488549618320611
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_industry_top5,Consumer Goods,17,6.488549618320611
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_industry_top5,Hospital & Health Care,15,5.7251908396946565
+DBSCAN_standard_min10_eps1.8376,Noise (-1),source_industry_top5,Automotive,14,5.343511450381679
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),126,55.26315789473684
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_population,Tranco general web-domain cohort,102,44.73684210526316
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_industry_top5,Real Estate,12,5.2631578947368425
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_industry_top5,Non-Profit Organization Management,11,4.824561403508772
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_industry_top5,Computer Software,10,4.385964912280702
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_industry_top5,Financial Services,10,4.385964912280702
+DBSCAN_standard_min10_eps1.8376,Cluster 0,source_industry_top5,Information Technology and Services,8,3.508771929824561
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),366,91.5
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_population,Tranco general web-domain cohort,34,8.5
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_industry_top5,Insurance,28,7.0
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_industry_top5,Electrical/Electronic Manufacturing,26,6.5
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_industry_top5,Hospitality,23,5.75
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_industry_top5,Information Technology and Services,22,5.5
+DBSCAN_standard_min10_eps1.8376,Cluster 1,source_industry_top5,Retail,22,5.5
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),34,70.83333333333333
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_population,Tranco general web-domain cohort,14,29.166666666666668
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_industry_top5,Non-Profit Organization Management,4,8.333333333333334
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_industry_top5,Hospital & Health Care,3,6.25
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_industry_top5,Consumer Goods,3,6.25
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_industry_top5,Higher Education,3,6.25
+DBSCAN_standard_min10_eps1.8376,Cluster 2,source_industry_top5,Oil & Energy,2,4.166666666666667
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),37,68.51851851851852
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_population,Tranco general web-domain cohort,17,31.48148148148148
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_industry_top5,Higher Education,7,12.962962962962964
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_industry_top5,Non-Profit Organization Management,5,9.25925925925926
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_industry_top5,Education Management,4,7.407407407407407
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_industry_top5,Automotive,2,3.7037037037037037
+DBSCAN_standard_min10_eps1.8376,Cluster 3,source_industry_top5,Construction,2,3.7037037037037037
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_population,StackScan large organisations (August 2026 snapshot),227,87.98449612403101
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_population,Tranco general web-domain cohort,31,12.015503875968992
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_industry_top5,Government Administration,19,7.364341085271318
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_industry_top5,Hospital & Health Care,16,6.2015503875969
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_industry_top5,Consumer Goods,16,6.2015503875969
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_industry_top5,Banking,16,6.2015503875969
+DBSCAN_capped_min10_eps1.8322,Noise (-1),source_industry_top5,Automotive,14,5.426356589147287
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_population,StackScan large organisations (August 2026 snapshot),126,55.26315789473684
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_population,Tranco general web-domain cohort,102,44.73684210526316
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_industry_top5,Real Estate,12,5.2631578947368425
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_industry_top5,Non-Profit Organization Management,11,4.824561403508772
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_industry_top5,Computer Software,10,4.385964912280702
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_industry_top5,Financial Services,10,4.385964912280702
+DBSCAN_capped_min10_eps1.8322,Cluster 0,source_industry_top5,Information Technology and Services,8,3.508771929824561
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_population,StackScan large organisations (August 2026 snapshot),368,91.54228855721394
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_population,Tranco general web-domain cohort,34,8.457711442786069
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_industry_top5,Insurance,28,6.965174129353234
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_industry_top5,Electrical/Electronic Manufacturing,25,6.218905472636816
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_industry_top5,Retail,23,5.721393034825871
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_industry_top5,Hospitality,23,5.721393034825871
+DBSCAN_capped_min10_eps1.8322,Cluster 1,source_industry_top5,Logistics and Supply Chain,22,5.472636815920398
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_population,StackScan large organisations (August 2026 snapshot),35,71.42857142857143
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_population,Tranco general web-domain cohort,14,28.571428571428573
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_industry_top5,Non-Profit Organization Management,4,8.16326530612245
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_industry_top5,Consumer Goods,4,8.16326530612245
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_industry_top5,Hospital & Health Care,3,6.122448979591836
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_industry_top5,Higher Education,3,6.122448979591836
+DBSCAN_capped_min10_eps1.8322,Cluster 2,source_industry_top5,Oil & Energy,2,4.081632653061225
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_population,StackScan large organisations (August 2026 snapshot),38,69.0909090909091
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_population,Tranco general web-domain cohort,17,30.90909090909091
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_industry_top5,Higher Education,7,12.727272727272727
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_industry_top5,Non-Profit Organization Management,5,9.090909090909092
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_industry_top5,Education Management,5,9.090909090909092
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_industry_top5,Automotive,2,3.6363636363636362
+DBSCAN_capped_min10_eps1.8322,Cluster 3,source_industry_top5,Construction,2,3.6363636363636362

@@ -1,0 +1,3 @@
+source_population,SPF + DMARC,SPF only,DMARC only,Neither,Unknown (critical DNS error)
+StackScan large organisations (August 2026 snapshot),74.75,21.125,1.7500000000000002,1.625,0.75
+Tranco general web-domain cohort,35.5,27.0,1.5,35.0,1.0

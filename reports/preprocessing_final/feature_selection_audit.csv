@@ -1,0 +1,39 @@
+source_feature,feature_group,selected,reason,transformation
+spf_include_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_a_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_mx_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_ip4_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_ip6_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_exists_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+spf_ptr_count,numeric_count,True,varies in eligible cohort and retained for core SPF/DMARC posture,log1p + median imputation + StandardScaler
+dmarc_pct,numeric_rate,True,varies in eligible cohort and retained for core SPF/DMARC posture,-1/absent sentinel -> missing; median imputation + StandardScaler
+dmarc_pct_explicit,binary,True,varies in eligible cohort and retained for core SPF/DMARC posture,most-frequent imputation; retained 0/1
+dmarc_rua_present,binary,True,varies in eligible cohort and retained for core SPF/DMARC posture,most-frequent imputation; retained 0/1
+dmarc_ruf_present,binary,True,varies in eligible cohort and retained for core SPF/DMARC posture,most-frequent imputation; retained 0/1
+spf_qualifier_class,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+dmarc_policy_effective,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+dmarc_subdomain_policy_effective,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+dmarc_adkim_effective,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+dmarc_aspf_effective,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+dmarc_fo_effective,categorical,True,varies in eligible cohort and retained for core SPF/DMARC posture,normalized policy/status category; OneHotEncoder
+domain,metadata_or_diagnostic,False,"identifier only; kept in metadata, never model input",not applied
+source_industry/source_country/source_population,metadata_or_diagnostic,False,post-clustering interpretation only; prevent metadata-driven clusters,not applied
+source_company_name/source_company_size/source_popularity_rank/tranco_rank/source_year_founded,metadata_or_diagnostic,False,organisation or ranking metadata; not primary security posture features,not applied
+spf_present,metadata_or_diagnostic,False,represented by SPF policy class including not_applicable; avoid duplicate presence weighting,not applied
+spf_record_count,metadata_or_diagnostic,False,multiple SPF records represented by explicit multiple_spf_records class,not applied
+spf_multiple_records,metadata_or_diagnostic,False,represented by multiple_spf_records qualifier class; avoid duplicate weighting,not applied
+spf_all_qualifier,metadata_or_diagnostic,False,replaced by raw-DNS-derived spf_qualifier_class to correct 25 missing classifications,not applied
+spf_redirect_present,metadata_or_diagnostic,False,redirect_no_all is represented by raw-DNS-derived SPF qualifier class,not applied
+spf_dns_lookup_terms_direct,metadata_or_diagnostic,False,aggregate overlaps mechanism counts; avoid double-counting SPF DNS terms,not applied
+dmarc_present,metadata_or_diagnostic,False,represented by DMARC policy not_applicable category; avoid duplicate presence weighting,not applied
+dmarc_record_count,metadata_or_diagnostic,False,duplicate of DMARC presence for this sample,not applied
+dmarc_multiple_records,metadata_or_diagnostic,False,constant/unsupported in this sample; no variation,not applied
+mx_present,metadata_or_diagnostic,False,"ancillary mail-routing signal, not part of primary SPF/DMARC feature definition",not applied
+mta_sts_dns_present/tls_rpt_dns_present/bimi_default_dns_present,metadata_or_diagnostic,False,optional security controls retained for separate analysis; not part of core SPF/DMARC model,not applied
+dns_query_error_count/dns_critical_error_count/dns_optional_error_count/dns_critical_status,metadata_or_diagnostic,False,"data-quality diagnostics, never model inputs",not applied
+scan_timestamp_utc,metadata_or_diagnostic,False,"scan metadata, not a posture feature",not applied
+source_*_snapshot_aug2026,metadata_or_diagnostic,False,"historical reference snapshots, kept separate from live DNS-derived features",not applied
+categorical__dmarc_subdomain_policy_effective_not_applicable,encoded_output,False,exact duplicate encoded column,dropped after encoding
+categorical__dmarc_adkim_effective_not_applicable,encoded_output,False,exact duplicate encoded column,dropped after encoding
+categorical__dmarc_aspf_effective_not_applicable,encoded_output,False,exact duplicate encoded column,dropped after encoding
+categorical__dmarc_fo_effective_not_applicable,encoded_output,False,exact duplicate encoded column,dropped after encoding

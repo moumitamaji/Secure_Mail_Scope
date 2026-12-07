@@ -1,0 +1,1001 @@
+domain,root_txt_outcome,spf_record_count_raw,spf_present_csv,spf_all_qualifier_old_parser,spf_qualifier_class_corrected,classification_note,critical_dns_error
+uhcw.nhs.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+vigilfuoco.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pcsun.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+geeksquad.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+eudres.eu,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jardeg.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+coindu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+factset.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jtsbd.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ddsb.ca,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+comitesg.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+integritymarketing.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+wfortlauderdaleresidences.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+akwagroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+flaschenpost.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+careertech-usa.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+patidardoors.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+compliancedepot.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+leonardohotels.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+agarwalpackers.id,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ncemsf.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rksk.dk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+biomarkt.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+idcce.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+upd.edu.ph,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+qd-sbg.com.qa,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kentowery.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mbulak.kg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+spardhaincred.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+detroitk12.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+firstcitizens.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+continentale.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tasco.com.vn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+molgroup.info,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+artisanrestaurantcollection.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bilentahaelektrik.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kone-marine.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+goldway.cc,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+grecotel.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+thereturn.online,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+otajinemedhastanesi.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+kbs.gov.my,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rautakesko.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+zoho.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+iesl.lk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+belfor.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+autoalliance.co.th,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+principalretirementindia.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+redfederal.org.ar,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hcma.vn,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ykteknoloji.com.tr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+unipolsai.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+webuyhousesnow.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+tiiame.uz,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+thehumanbean.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hi-p.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+vulcabras.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mycontact.az,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fattal.co.il,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+src.id,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gehealthcare.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mimt.gov.ir,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+officemax.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cgm.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+moraa.edu.af,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jandenul.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+renault-john.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kreditplus.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+unara.ug,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ghdlearning.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ukrsibbank.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jonesbrown.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gruppoitaliaimmobiliare.it,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+industriadelpetroleoygas.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+keurigdrpepper.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+delixi-electric.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+whirlpoolcorp.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ortems.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nacionalinn.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cosco-logisticsxn.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pawshake.it,answer,2,1.0,?all,multiple_spf_records,2 SPF records observed,False
+freshbetting353.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+6qdgn5ym.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+newmarcorp.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+imslogistics.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+thepiratebay3.co,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+alipourshop.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+988winapp.pk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+relish.it,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+virallink2.site,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+sahajamal.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+spartoo.dk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mekdsz.hu,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+westernbuzzcloud.nl,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+pressize.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+snc-2701.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+delicaforum.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+seattlemini.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hrtransit.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dnsstudy.africa,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aslroma2.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+puac.go.kr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bim.com.tr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dboitechng.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+unina.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+arcosa.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mazda.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+johnhancock.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mtt.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cognita.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+centralbankofindia.co.in,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+associatedbrc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kushalbharat.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+romgaz.ro,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+niagarawater.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+ellingtonpcb.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hifos.com.mx,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+propertypreswizard.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kempinski.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tecdisnetwork.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+umm.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+waterasleverage.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+joybuy.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+arbourgroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ndri.res.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rencons.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+zigup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cielgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+qja.com.au,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bsek.edu.pk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+banorte.com.mx,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+auto-owners.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+joinhomesmartegr.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tiosgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+caseys.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+methode.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+advantagesolutions.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ucsts.com,answer,1,1.0,missing,malformed_or_unparsed,all-like text is not a standalone SPF mechanism,False
+meliacuba.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+city-drive.pl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mydentist.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+customs.bg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gpabr.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hypeone.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+uasd.edu.do,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+max-boegl.nl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+roadone.com.cn,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+afep.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+marialuisa.foundation,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+advtech.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+businessandmore.pl,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nationwide.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+homlandgroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+agpglobal.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+olivegardenbr.com.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+astsensors.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lixil.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+sooryen.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+eurest.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ssi-schaefer.se,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lambethtogether.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jyvaskyla.fi,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+inditex.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+infogain.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+panyapiwat.ac.th,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+vinci.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+iveco.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gmfinancial.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+massfreemasonry.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+csslaval.gouv.qc.ca,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tinkoff-group.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+alliedinsurance.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+olympiacompanies.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+furmaniteusa.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+grupolux.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aviatronik.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pg.com.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+digipede.net,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+fortunehotels.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gls-pakete.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+navicenthealth.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ca.gov,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fortbras.com.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+riosteves.com,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+nexusleeds.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+profils.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+clarios.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ciyuu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+herooffroad.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+inspirededu.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+ztbl.com.pk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+franinsurance.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+askrealtor.sg,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+apibakersfield.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hardees.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+taskwell.com.au,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+liby.com.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+indusoft.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+destinationhotels.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+zto.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ensemblehp.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+caruaru.pe.gov.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gpminvestments.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+csisoftware.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+edu-upafa.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bam.nl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gt-tires.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cutrust.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tekom.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dpsbokaro.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+abnamro.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hcwbenefits.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tigerreality.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gseis.ru,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+coemfe.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kyocera-avx.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dongcheng-tools.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kronos.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+sarovarhotels.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fastgroup.biz,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+osterbottensvalfard.fi,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mrud.ir,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+vons.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+orange-business.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+usnh.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ase-ec.ru,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+audatex.us,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+coissionnacu.ie,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rosietheriveter.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+naismanila.edu.ph,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cam.es,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+marsh.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mresco.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+voiceforenergy.ca,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+danahospitality.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pel.com.pk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+drivelineretail.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+iontrading.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+palaceresorts.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+motus.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+regionijmegenopeenlijn.nl,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nsia.gov.af,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+carphonewarehouse.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+isoftstone.com.my,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ecolechatelard.ch,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+contrackwatts.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gazglobal.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+cryptoscout24.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hsbc.com.hk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+education.tas.gov.au,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bankofafrica.ma,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+familyheritagelife.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dreamnorthteam.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nalcochampion.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tacocabana.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+plugsky.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kitchenaid.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+demandtec.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+westgateresorts.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kwe.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+army.mil.ph,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kristiansand.kommune.no,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+northeastgrocery.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+xebia.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+efzg.hr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+csci.com.hk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+onestopvans.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+chinatax.gov.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+acefaca.fr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ecolesmaarif.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+akbank.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mtginsurance.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+macroinmobiliaria.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ten.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bepensa.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+newkinpogroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+milwaukeetool.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+dellcloudapplications.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aimbridgehospitality.com,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+teamwork-germany.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+psykiatri-regionh.dk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+derby.gov.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lidl.cz,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+abidali.info,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+hellodigi.ir,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+agmarbles.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+greenhouscommercials.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+consultoresavanzados.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+keirsey.foundation,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mbaemprendedores.es,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bsp.gov.ph,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+appliedclientnetwork.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+divinebuilders.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+spectraenergy.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+nilacaterers.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dcatools.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+carrier.it,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+vuforia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hotsson.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ciltturkiye.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+healthpro-heritage.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rio.rj.gov.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+axfood.se,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bnwconsulting.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+sastikhareedari.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+thakralcorp.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+daimler.com.mx,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+prudential.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+creativesociety.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+uan.edu.mx,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+qnb.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tryg.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cgdg.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rgc.ua,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+eccbc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ni.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+meikesolar.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+247.ai,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aureumpalacehotel.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dhl.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+teamhealth.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+piyushgoyal.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aliss.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+doag.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+usherbrooke.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+saint-gobain.pt,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+byd.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fidelityservices.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bonnatpets.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+chelmsford.k12.ma.us,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bmi.ir,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+potterholden.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fntic.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+woodplc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+globalcatering.ae,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+geekbar.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+itcportal.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lablabs.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+vinpearl.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+id-logistics.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+caringg.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mindef.gov.sg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tesco.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gbtil.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cu.edu.eg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kccworld.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+vinfastauto.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+thestorehousefirm.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+maestrilavoro.it,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+youmove.com.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bankmandiri.co.id,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+regence.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dsmaxproperties.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+smith.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+wagamama.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cpca.org.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+chinpoon.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+agentwebonline.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+nobuhospitality.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dotfoodscareers.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+encompasshealth.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+chileatiende.gob.cl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kenvue.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+assaabloyhospitality.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+finalokullari.com.tr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yaka.global,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fiemindustries.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+firstam.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tekna.no,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+deped.gov.ph,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+liv.me,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bgs.by,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+alqamzi.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rong-sheng.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+waheedgroup.com.pk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rtsintercoms.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+techsflow.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+arenasolutions.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+delphinhotel.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fl.com.mx,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cassialife.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+chihuahua.gob.mx,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+handyman.com.ph,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+visma.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+maristascruzdelsur.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+yapimerkezi.com.tr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gb-corporation.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+financialpower.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+roundtable.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pasadenaisd.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rbs.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jltcanada.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+teamuniteddenver.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+borets.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+froiz.es,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gelex.vn,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hayat.com.tr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jobsning.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+hashoohotels.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+conectiv-scs.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+chop.edu,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+moh.gov.jo,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+famil.ru,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+businesssuite.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+diginabled.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ozturkholding.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ustunberkholding.com.tr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aci-uk.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+childfundalliance.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rfsuny.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+diario-economia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cna.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rciiq.com,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+amecfw.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nuevarumasa.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bsbpower.com,answer,2,1.0,-all,multiple_spf_records,2 SPF records observed,False
+corp.ec,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rtsoft.ru,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ihcltata.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aston-group.com,answer,1,1.0,missing,no_all_or_redirect,Valid version token; no explicit all mechanism or redirect found,False
+dhnursing.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fda.gov,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fathallamarket.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+telusdigital.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jisu.edu.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ubcmillwrights.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jeep.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+globalpaydirect.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+recycleindiafoundation.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+business-partners.co,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+belstar.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ajhealthandlife.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+weichert.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pli-petronas.com.br,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+nutrisa.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+polamco.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mustikatama.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+micros.com,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+goodwrx.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+trans-global.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+csvcc.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+europe-en-france.gouv.fr,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+rexall.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+isobar.ch,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+uba.edu.ve,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cemros.ru,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yfai.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+radiclebalance.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aas.org.sg,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+erea.edu.au,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tbcbankgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+esic.nic.in,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rentokil-ths.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+enbridge.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+knitterly.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+leyard.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hutchinsontransmission.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+onlineevent.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cimorydairyland.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+knight-swift.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aoki-tsuyoshi.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gov.nu.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+midcounties.coop,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+azdoa.gov,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+projectbuiten.nl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+advancedbldg.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rheinmetall-automotive.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+eos-solutions.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lions.be,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lisd.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+federacionfine.info,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+provider-services.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+scjdevelopers.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+delmaoil.com,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+coca-colahellenic.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+uniview.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fluidrausa.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+exceliran.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lottehotel.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+imperialdade.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+partnersinnovationfund.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gou.go.ug,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+parceiromagalu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+wiwynn.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+amu.edu.pl,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+consteng-eg.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kostal.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+londoncitytrading.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fneas.org.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+vijayraja.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bradescocartoes.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+getwealthcoaching.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+amldlbd.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jgcamerica.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+podravka.hr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+acdclighting.us,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+goodmanmfg.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+onstore.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aawth-africa.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+imperiallogistics.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tnmtm.in,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+sante.gouv.sn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+modi.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+os2.eu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+communitycollegecareerconnect.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pozament.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+jinpeng-global.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+connexie.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hihindia.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+elitehighschool.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+habibmetro.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+argusbenefits.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bthefuture.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ndc.ae,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+noble-group.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tuc.com.tw,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+zepter.at,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+vsphere.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+amayaresorts.com,answer,2,1.0,-all,multiple_spf_records,2 SPF records observed,False
+dhl.com.jo,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+caretech-uk.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+presidencia.gob.pa,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+nas-goc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+phxgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nuk.edu.tw,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+nestin.co.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tecvox.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bulletproofcredit.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mensa.se,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+sman7bandung.sch.id,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+independentconcretepumping.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ms-ad-hd.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+baotu.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lpgcl.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+imperialichef.it,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+anaren.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+almunajemfoods.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+zan.fyi,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+newh.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+inextlogistics.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lovingcareagency.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+saskatchewan.ca,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+hondoscenter.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+microvision.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+iitr.ac.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lmcons.ru,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+hyundai.sa,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+unserebankenundversicherungen.info,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+juniorenterprises.eu,answer,2,1.0,~all,multiple_spf_records,2 SPF records observed,False
+matrik.edu.my,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+bpi.com.ph,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+travelers.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rrar.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tvel.ru,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+cobsbread.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tlcontrols.com,answer,2,1.0,~all,multiple_spf_records,2 SPF records observed,False
+godrejcp.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+veradigm.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+huazhu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cxp-usa.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+commonspirit.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mjp.go.cr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+acmoore.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+symlinc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ntu.edu.sg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kuokgroup.com.sg,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ktm.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pure-commerce.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+eaentrepreneurs.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rggu.ru,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aib.ie,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jltasia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+epsgroup.co.za,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+mop.ir,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+amalgamatedplantations.co.in,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+carlisleit.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+nilkamaledge.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+apriso.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+sokoshotels.fi,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+oca.com.ar,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tard.org.tr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cial.aero,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fozzy.ua,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+canon.no,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+gu.se,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+maga.lk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+avtovaz.ru,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aldautomotive.cl,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dzbrains.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+opf.edu.pk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bankofindia.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+earenfroe.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+rebosis.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pmp.com.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+naturafrig.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dr-gfs.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+essity.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+harriscomputer.de,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+redroof.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+clip-group.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+herminahospitalgroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+onusenegal.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mediamarkt.es,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+beyondsoft.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lyceumgroupofschools.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+redwoodglobalinc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+iap.co.ir,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+wexinc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ymcagta.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ecdoe.co.za,answer,1,1.0,-all,-all,One explicit all mechanism found,True
+ktb.co.th,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+nordic.se,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+dhakarachi.org,answer,1,1.0,missing,malformed_or_unparsed,SPF text does not have a standalone v=spf1 version token,False
+rezilabs.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aldurra.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+naimmolla.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lafilgroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ourafricanmarket.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+clubmahindra.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ninjavan.co,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+colsanitas.com,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+clarkcountynv.gov,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bahamas.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+abnnews.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+aaul.pt,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hbcg.vn,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+fiat.com.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bam.com.gt,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kwimgi.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+philasd.org,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+banquemisr.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+metlife.sk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+placesforpeople.co.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mobil.ru,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+cafedecoral.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+simu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kap.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+phoenix-int.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+mandalaybay.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cilt.co.nz,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+drsureshbhagia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+portalvr.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rbagroup.com.mx,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+redriversolutions.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fis.mat.br,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+avax-sa.gr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+continentaltire.mx,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+friuladria.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+afrp.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+macs.vic.edu.au,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+banamex.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+kemper.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+poly.com.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+originenergy.com.au,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ispahanitea.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bssaudio.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+angeliniindustries.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yardikube.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+travelenvoys.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+coupangls.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+fonds-chuga.fr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mol.gov.tw,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ae.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+technopark.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+globalu.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+alfanarprojects.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+volvotrucks.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+akhuwat.org.pk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+uaau-afro-asia.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cincinnatistate.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bancosantander.es,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+allstate.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pojing.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+enafor.dz,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fortitechpremixes.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+leviton.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+msaexportingplc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yxxl.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+radissonsantacruz.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+culina.co.uk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+weinmann.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+chicagopcg.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+u-emploi.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+first-bit.co,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+amarschools.com,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+javaltd.ge,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+autodeal.my,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rbsgc.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jpaa.or.jp,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ataa.sa,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+apgvbank.in,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+liverpoolvictoriafriendlysociety.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+alwalydevelopments.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jgc.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bioethico.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jandhled.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fairandlovelyfoundation.in,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+opencar.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ophotels.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dbcargo.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lakeridgehealth.on.ca,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+imm.gub.uy,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+axeljohnson.se,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+margcompusoft.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+univ-ouargla.dz,answer,1,1.0,missing,no_all_or_redirect,Valid version token; no explicit all mechanism or redirect found,False
+firstbalfour.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ford.com.cn,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mbfx.co,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+carrentalroadside.com,answer,2,1.0,~all,multiple_spf_records,2 SPF records observed,False
+drskids.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bancsabadell.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ib-tx.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+shwetaunggroup.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+socar.az,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+camarmex.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+enpower.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+laroche-posay.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+blueprism.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ahi.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+logisticadescomplicada.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+aster.qa,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+css.gob.pa,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mrdiy.co.th,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jobportal.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+jsikile.in,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dreso.sg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cfao.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mvafl.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+seher.org.pk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+irelandassignmenthelp.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+natwest.us,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+novae.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cbre.de,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ceecglobal.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yili.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+te.com,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+berettaholding.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mostlydesign.net,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+pillarhotels.com,answer,2,1.0,~all,multiple_spf_records,2 SPF records observed,False
+coldchain.com.my,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+infinitecare.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+eauxetforets.gov.ma,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lovesfashions.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tp-link.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+iau.ir,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+batco-group.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tirewarehouse.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+amartha.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+yildizhareketi.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+brevard.k12.fl.us,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+postbanken.no,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dkv.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cairofestivalcity.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+amerigas.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+usfoods.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ophiropt.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+whirlpool.fr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+autode.sk,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tributeportfolio.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cmacgm-log.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+tsdft.uk,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+centcom.mil,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+al-majid.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+algar.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bbw.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+geberit.ch,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+volvobuses.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ifg.id,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+humanise.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+riftvalleyuniversity.edu.et,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+qazkom.kz,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bbnevada.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+modernrealtygroupar.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+eon-ruhrgas.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pringles.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+deltaww.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+eczacibasituketim.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+asiainfo.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+theadilgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+onemobilitygroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bahamas.gov.bs,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+nationalsecurityframework.org,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+uniqlo.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cronos-groep.be,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+altstu.ru,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+altcom.ua,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mercedes-benz-niederlassungen.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+misys.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+md4lions.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+wyotech.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+capgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+myadvanceins.com,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+lippokarawaci.co.id,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gilbarco.com.br,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+soser.cl,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+metzdisplay.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+pilgroup.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+alamode.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+theparkhotels.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+dhl.com.mx,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ciusssnordmtl.ca,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+health.vic.gov.au,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ifafood.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+advanceqt.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+utn.edu.mx,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+daewooenc.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hayes-lemmerz.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+kpmg.fr,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+birlesmismarkalar.org.tr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+brigitte.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+gruppomps.it,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+hdi.com.uy,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+vonovia.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+novatek.ru,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+glanbia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+chinafirstunion.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+delonghi.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+yonyou.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+thehurstcampus.co.za,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+abxlogistics.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ueberland-camping.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+protontech.ch,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+balijamatrimony.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+obuvki.bg,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+attendanywhere.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+orderexperience.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+adria-mobil.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+bijoyweb.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rogmovies.onl,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+buffalo.jp,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+clevelandclinicmeded.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+onset.to,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+likecs.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+sjbdirectory.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+minesixcraft.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+procentov.cz,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+warunghoki88go.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+mygardenflag.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+getondown.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kurdbet.net,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+tottokun.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+railstotrails.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+uah.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+alfransi.com.sa,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+devenirenseignant.gouv.fr,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+crezu.es,answer,1,1.0,missing,malformed_or_unparsed,all-like text is not a standalone SPF mechanism,False
+mpsmonitor.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+inkish.news,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+telefi.ai,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+viact.ai,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+puertovenecia.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+davesource.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lv678thh.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ptgwp.gov.my,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+onoffpicture.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+f009jp8268.info,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+urbanhubzone.it,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+vegashero-italy.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+pdfconvertonline.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+cpimsp.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+burasi.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ruweb.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bfirstmail.com,answer,2,1.0,~all,multiple_spf_records,2 SPF records observed,False
+egerhirek.hu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+w2m5x7k.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+togel279cantik.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+mesaboogie.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+holdings.panasonic,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+1xbet-asji.top,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+otpget.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+usa33newss.top,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+rovsport.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+quality-for-dance.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+mycoresupplements.ie,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pornxxxvideo.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+1efile.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+voltarom.ro,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+teaser.fr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+fcpromobile.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+komo.co.il,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+puntofavorito.cr,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+liliyum.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+thewindowsclub.com,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+ken-on.co.jp,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+bigboxads.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pdcn.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+hardwarehut.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+gaycn.top,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+enzkreis.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lucesem.at,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+jennah-boutique.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+pornip.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+officiel-prevention.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+lagoscitypolytechnic.edu.ng,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+sultangeymskz.com.kz,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+societyandspace.org,answer,1,1.0,?all,?all,One explicit all mechanism found,False
+alfaunipac.com.br,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+schwabe.ch,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+mpvim.org,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+rspsidawangi.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+465591339.xyz,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+01host.ru,dns_error,0,,,unknown_dns_error,Root TXT lookup returned DNS error,True
+northguan-nsa.gov.tw,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+flyingcorkmedia.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+marval.com.co,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+freedot.biz,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+imo2021.ru,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+tr311dihati.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+nautaliaviajes.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ishumilou.cc,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+labor-staber.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kenh69.info,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+lunexariv.online,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+promessa.mx,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+my-system.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+blackbearcasinoresort.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+eyesmart.com.tw,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+macdu.in,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+really-learn-english.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+magar33.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+hyperpay.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+xiangpiaowu.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+broilking.de,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+privateceller.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+witn.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+whitehousehistory.org,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+kaosenlared.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+ccp.edu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+wildjournal.uk,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+greenslotwheel.it,nxdomain,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+accommodationgoldcoast.net,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+squarehospital.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+theryostore.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+stimuliunstock.qpon,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+sloop-dns.shop,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+dailycasinocorner.uk,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+smartbluevisionbase.nl,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+publicsectordns.gov.uk,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+webmdignite.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+primebusinesszone.nl,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+erecruitment.co.id,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+teleshtorm.xyz,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+zero99gmail.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+viachicago.org,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+777sz.org,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+cumtube.click,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+renuevatemovistar.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+wstx.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+netstock.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+xiyogo.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+classace.io,answer,2,1.0,?all,multiple_spf_records,2 SPF records observed,False
+breakingkerala.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rtfkt.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+pediatriajournal.ru,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+findmylinkes.ir,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+twelve.eu,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+sws.cz,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+tarbes.fr,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+elmundo.com.bo,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+uniwebsa.cc,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+abl-kimito.fi,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+appgateprod.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+jingyi.ink,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+2dsemiconductors.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+krasrab.ru,answer,1,1.0,missing,redirect_no_all,A redirect modifier is present; no explicit all mechanism,False
+worldallergyorganizationjournal.org,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+siamcougar.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+cpdkfwbt.cc,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+distri-company.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+ejemplos.co,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+brentroad.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+surveyspin.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+avere-global.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+garnierarabia.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cncytc.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+casinoagency.uk,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+unilocal.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+torrr.name,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+kanoner.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+iconia.co.jp,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+scottjoyce.net,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+cartoesdecredito.me,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+steptoe-johnson.com,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+emodul.tech,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+weathertrip.net,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+infovranjske.rs,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+repetitors.info,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+xrest.mobi,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+itorrents.org,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+yandex.lt,answer,2,1.0,-all,multiple_spf_records,2 SPF records observed,False
+impullse.com.ua,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+insightwriter.my,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ssjstrom.com,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+dailyorder.de,answer,1,1.0,-all,-all,One explicit all mechanism found,False
+radio1.bg,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+bemobtrcks.com,answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+ecertificat-nationalite.gov.bf,no_answer,0,0.0,missing,not_applicable,No SPF record observed in successful root TXT response,False
+visitgreenland.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+rogallylife.com,answer,1,1.0,~all,~all,One explicit all mechanism found,False
+heliantis.fr,answer,1,1.0,~all,~all,One explicit all mechanism found,False

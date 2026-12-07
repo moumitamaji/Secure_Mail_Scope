@@ -1,0 +1,21 @@
+source_industry,SPF + DMARC,SPF only,DMARC only,Neither,Unknown (critical DNS error)
+Hospital & Health Care,30,8,1,0,1
+Government Administration,31,8,1,0,0
+Retail,31,8,0,1,0
+Information Technology and Services,32,7,0,1,0
+Higher Education,28,11,0,0,1
+Construction,27,11,2,0,0
+Automotive,30,9,1,0,0
+Financial Services,28,11,1,0,0
+Non-Profit Organization Management,23,17,0,0,0
+Education Management,30,8,0,0,2
+Banking,37,2,0,0,1
+Insurance,34,2,2,2,0
+Real Estate,23,14,2,0,1
+Oil & Energy,30,7,0,3,0
+Food & Beverages,33,6,0,1,0
+Electrical/Electronic Manufacturing,34,6,0,0,0
+Consumer Goods,29,10,1,0,0
+Computer Software,25,10,1,4,0
+Hospitality,33,6,0,1,0
+Logistics and Supply Chain,30,8,2,0,0

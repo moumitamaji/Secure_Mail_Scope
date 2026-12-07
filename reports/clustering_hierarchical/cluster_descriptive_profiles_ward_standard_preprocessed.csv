@@ -1,0 +1,550 @@
+cluster,category,domain_count,feature,cluster_total,within_cluster_pct
+0,StackScan large organisations (August 2026 snapshot),111,source_population,130,85.38461538461539
+0,Tranco general web-domain cohort,19,source_population,130,14.615384615384615
+1,StackScan large organisations (August 2026 snapshot),62,source_population,71,87.32394366197182
+1,Tranco general web-domain cohort,9,source_population,71,12.67605633802817
+2,StackScan large organisations (August 2026 snapshot),130,source_population,232,56.03448275862069
+2,Tranco general web-domain cohort,102,source_population,232,43.96551724137931
+3,StackScan large organisations (August 2026 snapshot),320,source_population,353,90.65155807365439
+3,Tranco general web-domain cohort,33,source_population,353,9.34844192634561
+4,StackScan large organisations (August 2026 snapshot),84,source_population,92,91.30434782608695
+4,Tranco general web-domain cohort,8,source_population,92,8.695652173913043
+5,StackScan large organisations (August 2026 snapshot),10,source_population,12,83.33333333333333
+5,Tranco general web-domain cohort,2,source_population,12,16.666666666666668
+6,StackScan large organisations (August 2026 snapshot),13,source_population,16,81.25
+6,Tranco general web-domain cohort,3,source_population,16,18.75
+7,StackScan large organisations (August 2026 snapshot),47,source_population,65,72.3076923076923
+7,Tranco general web-domain cohort,18,source_population,65,27.692307692307693
+8,StackScan large organisations (August 2026 snapshot),12,source_population,12,100.0
+9,StackScan large organisations (August 2026 snapshot),5,source_population,9,55.55555555555556
+9,Tranco general web-domain cohort,4,source_population,9,44.44444444444444
+0,Automotive,6,source_industry,130,4.615384615384615
+0,Banking,8,source_industry,130,6.153846153846154
+0,Computer Software,3,source_industry,130,2.3076923076923075
+0,Construction,6,source_industry,130,4.615384615384615
+0,Consumer Goods,7,source_industry,130,5.384615384615385
+0,Education Management,5,source_industry,130,3.8461538461538463
+0,Electrical/Electronic Manufacturing,6,source_industry,130,4.615384615384615
+0,Financial Services,5,source_industry,130,3.8461538461538463
+0,Food & Beverages,2,source_industry,130,1.5384615384615385
+0,Government Administration,12,source_industry,130,9.23076923076923
+0,Higher Education,8,source_industry,130,6.153846153846154
+0,Hospital & Health Care,8,source_industry,130,6.153846153846154
+0,Hospitality,4,source_industry,130,3.076923076923077
+0,Information Technology and Services,3,source_industry,130,2.3076923076923075
+0,Insurance,2,source_industry,130,1.5384615384615385
+0,Logistics and Supply Chain,3,source_industry,130,2.3076923076923075
+0,Non-Profit Organization Management,8,source_industry,130,6.153846153846154
+0,Oil & Energy,6,source_industry,130,4.615384615384615
+0,Real Estate,5,source_industry,130,3.8461538461538463
+0,Retail,4,source_industry,130,3.076923076923077
+0,,19,source_industry,130,14.615384615384615
+1,Automotive,4,source_industry,71,5.633802816901408
+1,Banking,5,source_industry,71,7.042253521126761
+1,Computer Software,3,source_industry,71,4.225352112676056
+1,Construction,3,source_industry,71,4.225352112676056
+1,Consumer Goods,4,source_industry,71,5.633802816901408
+1,Education Management,2,source_industry,71,2.816901408450704
+1,Electrical/Electronic Manufacturing,1,source_industry,71,1.408450704225352
+1,Financial Services,3,source_industry,71,4.225352112676056
+1,Food & Beverages,6,source_industry,71,8.450704225352112
+1,Government Administration,3,source_industry,71,4.225352112676056
+1,Higher Education,4,source_industry,71,5.633802816901408
+1,Hospital & Health Care,3,source_industry,71,4.225352112676056
+1,Hospitality,2,source_industry,71,2.816901408450704
+1,Information Technology and Services,2,source_industry,71,2.816901408450704
+1,Insurance,3,source_industry,71,4.225352112676056
+1,Logistics and Supply Chain,3,source_industry,71,4.225352112676056
+1,Oil & Energy,7,source_industry,71,9.859154929577464
+1,Real Estate,1,source_industry,71,1.408450704225352
+1,Retail,3,source_industry,71,4.225352112676056
+1,,9,source_industry,71,12.67605633802817
+2,Automotive,6,source_industry,232,2.586206896551724
+2,Banking,1,source_industry,232,0.43103448275862066
+2,Computer Software,10,source_industry,232,4.310344827586207
+2,Construction,7,source_industry,232,3.0172413793103448
+2,Consumer Goods,7,source_industry,232,3.0172413793103448
+2,Education Management,2,source_industry,232,0.8620689655172413
+2,Electrical/Electronic Manufacturing,6,source_industry,232,2.586206896551724
+2,Financial Services,10,source_industry,232,4.310344827586207
+2,Food & Beverages,5,source_industry,232,2.1551724137931036
+2,Government Administration,6,source_industry,232,2.586206896551724
+2,Higher Education,4,source_industry,232,1.7241379310344827
+2,Hospital & Health Care,4,source_industry,232,1.7241379310344827
+2,Hospitality,5,source_industry,232,2.1551724137931036
+2,Information Technology and Services,8,source_industry,232,3.4482758620689653
+2,Insurance,3,source_industry,232,1.293103448275862
+2,Logistics and Supply Chain,7,source_industry,232,3.0172413793103448
+2,Non-Profit Organization Management,12,source_industry,232,5.172413793103448
+2,Oil & Energy,8,source_industry,232,3.4482758620689653
+2,Real Estate,12,source_industry,232,5.172413793103448
+2,Retail,7,source_industry,232,3.0172413793103448
+2,,102,source_industry,232,43.96551724137931
+3,Automotive,17,source_industry,353,4.81586402266289
+3,Banking,16,source_industry,353,4.53257790368272
+3,Computer Software,16,source_industry,353,4.53257790368272
+3,Construction,16,source_industry,353,4.53257790368272
+3,Consumer Goods,12,source_industry,353,3.3994334277620397
+3,Education Management,18,source_industry,353,5.09915014164306
+3,Electrical/Electronic Manufacturing,23,source_industry,353,6.515580736543909
+3,Financial Services,16,source_industry,353,4.53257790368272
+3,Food & Beverages,17,source_industry,353,4.81586402266289
+3,Government Administration,9,source_industry,353,2.54957507082153
+3,Higher Education,10,source_industry,353,2.8328611898016995
+3,Hospital & Health Care,16,source_industry,353,4.53257790368272
+3,Hospitality,16,source_industry,353,4.53257790368272
+3,Information Technology and Services,20,source_industry,353,5.665722379603399
+3,Insurance,27,source_industry,353,7.648725212464589
+3,Logistics and Supply Chain,21,source_industry,353,5.949008498583569
+3,Non-Profit Organization Management,10,source_industry,353,2.8328611898016995
+3,Oil & Energy,12,source_industry,353,3.3994334277620397
+3,Real Estate,13,source_industry,353,3.68271954674221
+3,Retail,15,source_industry,353,4.2492917847025495
+3,,33,source_industry,353,9.34844192634561
+4,Automotive,4,source_industry,92,4.3478260869565215
+4,Banking,5,source_industry,92,5.434782608695652
+4,Computer Software,3,source_industry,92,3.260869565217391
+4,Construction,3,source_industry,92,3.260869565217391
+4,Consumer Goods,4,source_industry,92,4.3478260869565215
+4,Education Management,5,source_industry,92,5.434782608695652
+4,Electrical/Electronic Manufacturing,4,source_industry,92,4.3478260869565215
+4,Financial Services,2,source_industry,92,2.1739130434782608
+4,Food & Beverages,5,source_industry,92,5.434782608695652
+4,Government Administration,5,source_industry,92,5.434782608695652
+4,Higher Education,3,source_industry,92,3.260869565217391
+4,Hospital & Health Care,3,source_industry,92,3.260869565217391
+4,Hospitality,9,source_industry,92,9.782608695652174
+4,Information Technology and Services,5,source_industry,92,5.434782608695652
+4,Insurance,2,source_industry,92,2.1739130434782608
+4,Logistics and Supply Chain,3,source_industry,92,3.260869565217391
+4,Non-Profit Organization Management,4,source_industry,92,4.3478260869565215
+4,Oil & Energy,4,source_industry,92,4.3478260869565215
+4,Real Estate,3,source_industry,92,3.260869565217391
+4,Retail,8,source_industry,92,8.695652173913043
+4,,8,source_industry,92,8.695652173913043
+5,Banking,1,source_industry,12,8.333333333333334
+5,Consumer Goods,2,source_industry,12,16.666666666666668
+5,Higher Education,2,source_industry,12,16.666666666666668
+5,Hospital & Health Care,1,source_industry,12,8.333333333333334
+5,Insurance,1,source_industry,12,8.333333333333334
+5,Logistics and Supply Chain,1,source_industry,12,8.333333333333334
+5,Non-Profit Organization Management,1,source_industry,12,8.333333333333334
+5,Retail,1,source_industry,12,8.333333333333334
+5,,2,source_industry,12,16.666666666666668
+6,Construction,1,source_industry,16,6.25
+6,Consumer Goods,1,source_industry,16,6.25
+6,Education Management,1,source_industry,16,6.25
+6,Financial Services,1,source_industry,16,6.25
+6,Food & Beverages,1,source_industry,16,6.25
+6,Government Administration,3,source_industry,16,18.75
+6,Higher Education,1,source_industry,16,6.25
+6,Information Technology and Services,2,source_industry,16,12.5
+6,Logistics and Supply Chain,1,source_industry,16,6.25
+6,Real Estate,1,source_industry,16,6.25
+6,,3,source_industry,16,18.75
+7,Automotive,3,source_industry,65,4.615384615384615
+7,Banking,1,source_industry,65,1.5384615384615385
+7,Computer Software,3,source_industry,65,4.615384615384615
+7,Construction,3,source_industry,65,4.615384615384615
+7,Consumer Goods,1,source_industry,65,1.5384615384615385
+7,Education Management,4,source_industry,65,6.153846153846154
+7,Financial Services,1,source_industry,65,1.5384615384615385
+7,Food & Beverages,2,source_industry,65,3.076923076923077
+7,Government Administration,2,source_industry,65,3.076923076923077
+7,Higher Education,7,source_industry,65,10.76923076923077
+7,Hospital & Health Care,4,source_industry,65,6.153846153846154
+7,Hospitality,3,source_industry,65,4.615384615384615
+7,Insurance,1,source_industry,65,1.5384615384615385
+7,Logistics and Supply Chain,1,source_industry,65,1.5384615384615385
+7,Non-Profit Organization Management,5,source_industry,65,7.6923076923076925
+7,Oil & Energy,2,source_industry,65,3.076923076923077
+7,Real Estate,2,source_industry,65,3.076923076923077
+7,Retail,2,source_industry,65,3.076923076923077
+7,,18,source_industry,65,27.692307692307693
+8,Banking,2,source_industry,12,16.666666666666668
+8,Computer Software,2,source_industry,12,16.666666666666668
+8,Consumer Goods,1,source_industry,12,8.333333333333334
+8,Financial Services,2,source_industry,12,16.666666666666668
+8,Food & Beverages,1,source_industry,12,8.333333333333334
+8,Hospitality,1,source_industry,12,8.333333333333334
+8,Insurance,1,source_industry,12,8.333333333333334
+8,Oil & Energy,1,source_industry,12,8.333333333333334
+8,Real Estate,1,source_industry,12,8.333333333333334
+9,Construction,1,source_industry,9,11.11111111111111
+9,Consumer Goods,1,source_industry,9,11.11111111111111
+9,Education Management,1,source_industry,9,11.11111111111111
+9,Food & Beverages,1,source_industry,9,11.11111111111111
+9,Real Estate,1,source_industry,9,11.11111111111111
+9,,4,source_industry,9,44.44444444444444
+0,Afghanistan,1,source_country,130,0.7692307692307693
+0,Argentina,1,source_country,130,0.7692307692307693
+0,Australia,1,source_country,130,0.7692307692307693
+0,Austria,1,source_country,130,0.7692307692307693
+0,Azerbaijan,1,source_country,130,0.7692307692307693
+0,Bahamas,1,source_country,130,0.7692307692307693
+0,Bangladesh,3,source_country,130,2.3076923076923075
+0,Belarus,1,source_country,130,0.7692307692307693
+0,Brazil,3,source_country,130,2.3076923076923075
+0,Canada,3,source_country,130,2.3076923076923075
+0,China,1,source_country,130,0.7692307692307693
+0,Colombia,1,source_country,130,0.7692307692307693
+0,Cuba,1,source_country,130,0.7692307692307693
+0,Denmark,1,source_country,130,0.7692307692307693
+0,Egypt,1,source_country,130,0.7692307692307693
+0,Ethiopia,2,source_country,130,1.5384615384615385
+0,Finland,1,source_country,130,0.7692307692307693
+0,France,4,source_country,130,3.076923076923077
+0,Germany,5,source_country,130,3.8461538461538463
+0,Greece,1,source_country,130,0.7692307692307693
+0,Hong Kong,1,source_country,130,0.7692307692307693
+0,India,5,source_country,130,3.8461538461538463
+0,Indonesia,2,source_country,130,1.5384615384615385
+0,Iran,4,source_country,130,3.076923076923077
+0,Ivory Coast,1,source_country,130,0.7692307692307693
+0,Japan,1,source_country,130,0.7692307692307693
+0,Kazakhstan,1,source_country,130,0.7692307692307693
+0,Kyrgyzstan,1,source_country,130,0.7692307692307693
+0,Mexico,2,source_country,130,1.5384615384615385
+0,Morocco,1,source_country,130,0.7692307692307693
+0,Myanmar,1,source_country,130,0.7692307692307693
+0,Netherlands,4,source_country,130,3.076923076923077
+0,Nigeria,1,source_country,130,0.7692307692307693
+0,Pakistan,2,source_country,130,1.5384615384615385
+0,Panama,1,source_country,130,0.7692307692307693
+0,Peru,2,source_country,130,1.5384615384615385
+0,Philippines,3,source_country,130,2.3076923076923075
+0,Portugal,1,source_country,130,0.7692307692307693
+0,Romania,1,source_country,130,0.7692307692307693
+0,Russia,2,source_country,130,1.5384615384615385
+0,Singapore,1,source_country,130,0.7692307692307693
+0,South Africa,2,source_country,130,1.5384615384615385
+0,Spain,2,source_country,130,1.5384615384615385
+0,Sri Lanka,1,source_country,130,0.7692307692307693
+0,Sweden,2,source_country,130,1.5384615384615385
+0,Switzerland,1,source_country,130,0.7692307692307693
+0,Taiwan,4,source_country,130,3.076923076923077
+0,Turkey,3,source_country,130,2.3076923076923075
+0,Uganda,1,source_country,130,0.7692307692307693
+0,Ukraine,2,source_country,130,1.5384615384615385
+0,United Arab Emirates,1,source_country,130,0.7692307692307693
+0,United Kingdom,3,source_country,130,2.3076923076923075
+0,United States,15,source_country,130,11.538461538461538
+0,Uruguay,1,source_country,130,0.7692307692307693
+0,Uzbekistan,1,source_country,130,0.7692307692307693
+0,,19,source_country,130,14.615384615384615
+1,Argentina,1,source_country,71,1.408450704225352
+1,Australia,1,source_country,71,1.408450704225352
+1,Austria,1,source_country,71,1.408450704225352
+1,Belgium,1,source_country,71,1.408450704225352
+1,Brazil,3,source_country,71,4.225352112676056
+1,Canada,1,source_country,71,1.408450704225352
+1,China,1,source_country,71,1.408450704225352
+1,Croatia,1,source_country,71,1.408450704225352
+1,Denmark,1,source_country,71,1.408450704225352
+1,Egypt,1,source_country,71,1.408450704225352
+1,France,2,source_country,71,2.816901408450704
+1,Germany,4,source_country,71,5.633802816901408
+1,Greece,1,source_country,71,1.408450704225352
+1,Guatemala,1,source_country,71,1.408450704225352
+1,Hungary,1,source_country,71,1.408450704225352
+1,India,1,source_country,71,1.408450704225352
+1,Indonesia,4,source_country,71,5.633802816901408
+1,Iran,2,source_country,71,2.816901408450704
+1,Italy,5,source_country,71,7.042253521126761
+1,Japan,1,source_country,71,1.408450704225352
+1,Mexico,2,source_country,71,2.816901408450704
+1,Morocco,1,source_country,71,1.408450704225352
+1,Poland,1,source_country,71,1.408450704225352
+1,Russia,1,source_country,71,1.408450704225352
+1,Singapore,3,source_country,71,4.225352112676056
+1,Sri Lanka,1,source_country,71,1.408450704225352
+1,Switzerland,1,source_country,71,1.408450704225352
+1,Taiwan,1,source_country,71,1.408450704225352
+1,Thailand,1,source_country,71,1.408450704225352
+1,Turkey,1,source_country,71,1.408450704225352
+1,United Arab Emirates,1,source_country,71,1.408450704225352
+1,United Kingdom,1,source_country,71,1.408450704225352
+1,United States,12,source_country,71,16.901408450704224
+1,Vietnam,1,source_country,71,1.408450704225352
+1,,9,source_country,71,12.67605633802817
+2,Austria,2,source_country,232,0.8620689655172413
+2,Azerbaijan,1,source_country,232,0.43103448275862066
+2,Bolivia,1,source_country,232,0.43103448275862066
+2,Brazil,3,source_country,232,1.293103448275862
+2,British Virgin Islands,1,source_country,232,0.43103448275862066
+2,Canada,4,source_country,232,1.7241379310344827
+2,Chile,2,source_country,232,0.8620689655172413
+2,China,15,source_country,232,6.4655172413793105
+2,Colombia,2,source_country,232,0.8620689655172413
+2,Egypt,3,source_country,232,1.293103448275862
+2,France,2,source_country,232,0.8620689655172413
+2,Germany,3,source_country,232,1.293103448275862
+2,Hong Kong,1,source_country,232,0.43103448275862066
+2,India,9,source_country,232,3.8793103448275863
+2,Indonesia,1,source_country,232,0.43103448275862066
+2,Iran,3,source_country,232,1.293103448275862
+2,Ireland,1,source_country,232,0.43103448275862066
+2,Italy,1,source_country,232,0.43103448275862066
+2,Ivory Coast,1,source_country,232,0.43103448275862066
+2,Kuwait,1,source_country,232,0.43103448275862066
+2,Nigeria,1,source_country,232,0.43103448275862066
+2,Pakistan,3,source_country,232,1.293103448275862
+2,Philippines,2,source_country,232,0.8620689655172413
+2,Qatar,1,source_country,232,0.43103448275862066
+2,Russia,4,source_country,232,1.7241379310344827
+2,Saudi Arabia,2,source_country,232,0.8620689655172413
+2,Senegal,1,source_country,232,0.43103448275862066
+2,Singapore,1,source_country,232,0.43103448275862066
+2,South Africa,3,source_country,232,1.293103448275862
+2,South Korea,1,source_country,232,0.43103448275862066
+2,Spain,2,source_country,232,0.8620689655172413
+2,Sweden,1,source_country,232,0.43103448275862066
+2,Taiwan,1,source_country,232,0.43103448275862066
+2,Thailand,1,source_country,232,0.43103448275862066
+2,Turkey,4,source_country,232,1.7241379310344827
+2,Uganda,1,source_country,232,0.43103448275862066
+2,United Arab Emirates,2,source_country,232,0.8620689655172413
+2,United Kingdom,3,source_country,232,1.293103448275862
+2,United States,37,source_country,232,15.948275862068966
+2,Uruguay,1,source_country,232,0.43103448275862066
+2,Venezuela,1,source_country,232,0.43103448275862066
+2,,102,source_country,232,43.96551724137931
+3,Afghanistan,1,source_country,353,0.28328611898017
+3,Angola,1,source_country,353,0.28328611898017
+3,Argentina,1,source_country,353,0.28328611898017
+3,Australia,2,source_country,353,0.56657223796034
+3,Belgium,3,source_country,353,0.8498583569405099
+3,Brazil,9,source_country,353,2.54957507082153
+3,Canada,8,source_country,353,2.26628895184136
+3,Chile,2,source_country,353,0.56657223796034
+3,China,14,source_country,353,3.9660056657223794
+3,Colombia,2,source_country,353,0.56657223796034
+3,Costa Rica,1,source_country,353,0.28328611898017
+3,Czechia,1,source_country,353,0.28328611898017
+3,Denmark,1,source_country,353,0.28328611898017
+3,Ecuador,1,source_country,353,0.28328611898017
+3,Egypt,2,source_country,353,0.56657223796034
+3,Finland,1,source_country,353,0.28328611898017
+3,France,7,source_country,353,1.9830028328611897
+3,Georgia,1,source_country,353,0.28328611898017
+3,Germany,10,source_country,353,2.8328611898016995
+3,Greece,1,source_country,353,0.28328611898017
+3,Hong Kong,1,source_country,353,0.28328611898017
+3,India,16,source_country,353,4.53257790368272
+3,Indonesia,4,source_country,353,1.13314447592068
+3,Ireland,3,source_country,353,0.8498583569405099
+3,Italy,4,source_country,353,1.13314447592068
+3,Japan,1,source_country,353,0.28328611898017
+3,Jordan,1,source_country,353,0.28328611898017
+3,Kuwait,1,source_country,353,0.28328611898017
+3,Lithuania,1,source_country,353,0.28328611898017
+3,Luxembourg,1,source_country,353,0.28328611898017
+3,Malaysia,2,source_country,353,0.56657223796034
+3,Mauritius,1,source_country,353,0.28328611898017
+3,Mexico,5,source_country,353,1.4164305949008498
+3,Morocco,1,source_country,353,0.28328611898017
+3,Netherlands,4,source_country,353,1.13314447592068
+3,New Zealand,1,source_country,353,0.28328611898017
+3,Nigeria,2,source_country,353,0.56657223796034
+3,Norway,3,source_country,353,0.8498583569405099
+3,Pakistan,4,source_country,353,1.13314447592068
+3,Panama,1,source_country,353,0.28328611898017
+3,Philippines,3,source_country,353,0.8498583569405099
+3,Portugal,2,source_country,353,0.56657223796034
+3,Qatar,3,source_country,353,0.8498583569405099
+3,Russia,2,source_country,353,0.56657223796034
+3,Saudi Arabia,3,source_country,353,0.8498583569405099
+3,Singapore,5,source_country,353,1.4164305949008498
+3,Slovakia,1,source_country,353,0.28328611898017
+3,South Africa,3,source_country,353,0.8498583569405099
+3,South Korea,1,source_country,353,0.28328611898017
+3,Spain,7,source_country,353,1.9830028328611897
+3,Sri Lanka,1,source_country,353,0.28328611898017
+3,Sweden,3,source_country,353,0.8498583569405099
+3,Switzerland,6,source_country,353,1.6997167138810199
+3,Tunisia,1,source_country,353,0.28328611898017
+3,Turkey,8,source_country,353,2.26628895184136
+3,Uganda,1,source_country,353,0.28328611898017
+3,United Arab Emirates,5,source_country,353,1.4164305949008498
+3,United Kingdom,21,source_country,353,5.949008498583569
+3,United States,115,source_country,353,32.577903682719544
+3,Vietnam,3,source_country,353,0.8498583569405099
+3,,33,source_country,353,9.34844192634561
+4,Australia,3,source_country,92,3.260869565217391
+4,Brazil,2,source_country,92,2.1739130434782608
+4,Canada,5,source_country,92,5.434782608695652
+4,China,2,source_country,92,2.1739130434782608
+4,Denmark,1,source_country,92,1.0869565217391304
+4,Egypt,1,source_country,92,1.0869565217391304
+4,Finland,1,source_country,92,1.0869565217391304
+4,France,3,source_country,92,3.260869565217391
+4,Germany,5,source_country,92,5.434782608695652
+4,India,1,source_country,92,1.0869565217391304
+4,Iraq,1,source_country,92,1.0869565217391304
+4,Ireland,1,source_country,92,1.0869565217391304
+4,Israel,1,source_country,92,1.0869565217391304
+4,Italy,2,source_country,92,2.1739130434782608
+4,Japan,3,source_country,92,3.260869565217391
+4,Malaysia,1,source_country,92,1.0869565217391304
+4,Mexico,3,source_country,92,3.260869565217391
+4,Morocco,1,source_country,92,1.0869565217391304
+4,Norway,2,source_country,92,2.1739130434782608
+4,Pakistan,1,source_country,92,1.0869565217391304
+4,Panama,1,source_country,92,1.0869565217391304
+4,Philippines,3,source_country,92,3.260869565217391
+4,Russia,2,source_country,92,2.1739130434782608
+4,Singapore,3,source_country,92,3.260869565217391
+4,South Africa,1,source_country,92,1.0869565217391304
+4,South Korea,1,source_country,92,1.0869565217391304
+4,Sweden,1,source_country,92,1.0869565217391304
+4,Taiwan,1,source_country,92,1.0869565217391304
+4,Thailand,1,source_country,92,1.0869565217391304
+4,Turkey,1,source_country,92,1.0869565217391304
+4,Ukraine,1,source_country,92,1.0869565217391304
+4,United Arab Emirates,1,source_country,92,1.0869565217391304
+4,United Kingdom,7,source_country,92,7.608695652173913
+4,United States,19,source_country,92,20.652173913043477
+4,Vietnam,1,source_country,92,1.0869565217391304
+4,,8,source_country,92,8.695652173913043
+5,France,1,source_country,12,8.333333333333334
+5,Germany,1,source_country,12,8.333333333333334
+5,India,1,source_country,12,8.333333333333334
+5,Italy,1,source_country,12,8.333333333333334
+5,Japan,1,source_country,12,8.333333333333334
+5,Netherlands,1,source_country,12,8.333333333333334
+5,Poland,1,source_country,12,8.333333333333334
+5,Russia,1,source_country,12,8.333333333333334
+5,Sweden,2,source_country,12,16.666666666666668
+5,,2,source_country,12,16.666666666666668
+6,Bulgaria,1,source_country,16,6.25
+6,Canada,2,source_country,16,12.5
+6,Dominican Republic,1,source_country,16,6.25
+6,India,2,source_country,16,12.5
+6,Jordan,1,source_country,16,6.25
+6,Luxembourg,1,source_country,16,6.25
+6,Malaysia,1,source_country,16,6.25
+6,Poland,1,source_country,16,6.25
+6,United Kingdom,1,source_country,16,6.25
+6,United States,2,source_country,16,12.5
+6,,3,source_country,16,18.75
+7,Algeria,2,source_country,65,3.076923076923077
+7,Argentina,1,source_country,65,1.5384615384615385
+7,Bangladesh,1,source_country,65,1.5384615384615385
+7,Brazil,5,source_country,65,7.6923076923076925
+7,China,1,source_country,65,1.5384615384615385
+7,Croatia,1,source_country,65,1.5384615384615385
+7,Finland,1,source_country,65,1.5384615384615385
+7,India,5,source_country,65,7.6923076923076925
+7,Indonesia,1,source_country,65,1.5384615384615385
+7,Japan,1,source_country,65,1.5384615384615385
+7,Mali,1,source_country,65,1.5384615384615385
+7,Mexico,3,source_country,65,4.615384615384615
+7,Poland,1,source_country,65,1.5384615384615385
+7,Russia,2,source_country,65,3.076923076923077
+7,Senegal,1,source_country,65,1.5384615384615385
+7,Singapore,1,source_country,65,1.5384615384615385
+7,South Africa,2,source_country,65,3.076923076923077
+7,Switzerland,2,source_country,65,3.076923076923077
+7,Thailand,1,source_country,65,1.5384615384615385
+7,Ukraine,1,source_country,65,1.5384615384615385
+7,United Kingdom,4,source_country,65,6.153846153846154
+7,United States,9,source_country,65,13.846153846153847
+7,,18,source_country,65,27.692307692307693
+8,Hong Kong,1,source_country,12,8.333333333333334
+8,India,1,source_country,12,8.333333333333334
+8,Spain,1,source_country,12,8.333333333333334
+8,Turkey,1,source_country,12,8.333333333333334
+8,United Kingdom,2,source_country,12,16.666666666666668
+8,United States,6,source_country,12,50.0
+9,Egypt,1,source_country,9,11.11111111111111
+9,India,2,source_country,9,22.22222222222222
+9,Jordan,1,source_country,9,11.11111111111111
+9,United Arab Emirates,1,source_country,9,11.11111111111111
+9,,4,source_country,9,44.44444444444444
+0,missing,2,dmarc_policy,130,1.5384615384615385
+0,none,65,dmarc_policy,130,50.0
+0,quarantine,32,dmarc_policy,130,24.615384615384617
+0,reject,31,dmarc_policy,130,23.846153846153847
+1,none,27,dmarc_policy,71,38.028169014084504
+1,quarantine,24,dmarc_policy,71,33.80281690140845
+1,reject,20,dmarc_policy,71,28.169014084507044
+2,missing,231,dmarc_policy,232,99.56896551724138
+2,reject,1,dmarc_policy,232,0.43103448275862066
+3,none,125,dmarc_policy,353,35.41076487252125
+3,quarantine,79,dmarc_policy,353,22.379603399433428
+3,reject,148,dmarc_policy,353,41.92634560906516
+3,unknown,1,dmarc_policy,353,0.28328611898017
+4,none,34,dmarc_policy,92,36.95652173913044
+4,quarantine,29,dmarc_policy,92,31.52173913043478
+4,reject,29,dmarc_policy,92,31.52173913043478
+5,none,5,dmarc_policy,12,41.666666666666664
+5,quarantine,2,dmarc_policy,12,16.666666666666668
+5,reject,5,dmarc_policy,12,41.666666666666664
+6,quarantine,14,dmarc_policy,16,87.5
+6,reject,2,dmarc_policy,16,12.5
+7,missing,65,dmarc_policy,65,100.0
+8,missing,1,dmarc_policy,12,8.333333333333334
+8,none,1,dmarc_policy,12,8.333333333333334
+8,quarantine,2,dmarc_policy,12,16.666666666666668
+8,reject,8,dmarc_policy,12,66.66666666666667
+9,missing,7,dmarc_policy,9,77.77777777777777
+9,none,1,dmarc_policy,9,11.11111111111111
+9,reject,1,dmarc_policy,9,11.11111111111111
+0,-all,52,spf_qualifier_class_corrected,130,40.0
+0,?all,4,spf_qualifier_class_corrected,130,3.076923076923077
+0,multiple_spf_records,2,spf_qualifier_class_corrected,130,1.5384615384615385
+0,no_all_or_redirect,1,spf_qualifier_class_corrected,130,0.7692307692307693
+0,redirect_no_all,1,spf_qualifier_class_corrected,130,0.7692307692307693
+0,~all,70,spf_qualifier_class_corrected,130,53.84615384615385
+1,-all,44,spf_qualifier_class_corrected,71,61.971830985915496
+1,?all,1,spf_qualifier_class_corrected,71,1.408450704225352
+1,multiple_spf_records,1,spf_qualifier_class_corrected,71,1.408450704225352
+1,redirect_no_all,1,spf_qualifier_class_corrected,71,1.408450704225352
+1,~all,24,spf_qualifier_class_corrected,71,33.80281690140845
+2,-all,76,spf_qualifier_class_corrected,232,32.758620689655174
+2,?all,3,spf_qualifier_class_corrected,232,1.293103448275862
+2,multiple_spf_records,4,spf_qualifier_class_corrected,232,1.7241379310344827
+2,not_applicable,83,spf_qualifier_class_corrected,232,35.775862068965516
+2,redirect_no_all,5,spf_qualifier_class_corrected,232,2.1551724137931036
+2,~all,61,spf_qualifier_class_corrected,232,26.29310344827586
+3,-all,171,spf_qualifier_class_corrected,353,48.44192634560906
+3,?all,2,spf_qualifier_class_corrected,353,0.56657223796034
+3,malformed_or_unparsed,1,spf_qualifier_class_corrected,353,0.28328611898017
+3,multiple_spf_records,2,spf_qualifier_class_corrected,353,0.56657223796034
+3,not_applicable,17,spf_qualifier_class_corrected,353,4.81586402266289
+3,redirect_no_all,12,spf_qualifier_class_corrected,353,3.3994334277620397
+3,~all,148,spf_qualifier_class_corrected,353,41.92634560906516
+4,-all,44,spf_qualifier_class_corrected,92,47.82608695652174
+4,malformed_or_unparsed,1,spf_qualifier_class_corrected,92,1.0869565217391304
+4,~all,47,spf_qualifier_class_corrected,92,51.08695652173913
+5,-all,6,spf_qualifier_class_corrected,12,50.0
+5,~all,6,spf_qualifier_class_corrected,12,50.0
+6,-all,5,spf_qualifier_class_corrected,16,31.25
+6,redirect_no_all,1,spf_qualifier_class_corrected,16,6.25
+6,~all,10,spf_qualifier_class_corrected,16,62.5
+7,-all,13,spf_qualifier_class_corrected,65,20.0
+7,?all,4,spf_qualifier_class_corrected,65,6.153846153846154
+7,malformed_or_unparsed,1,spf_qualifier_class_corrected,65,1.5384615384615385
+7,multiple_spf_records,1,spf_qualifier_class_corrected,65,1.5384615384615385
+7,no_all_or_redirect,1,spf_qualifier_class_corrected,65,1.5384615384615385
+7,~all,45,spf_qualifier_class_corrected,65,69.23076923076923
+8,-all,5,spf_qualifier_class_corrected,12,41.666666666666664
+8,~all,7,spf_qualifier_class_corrected,12,58.333333333333336
+9,-all,3,spf_qualifier_class_corrected,9,33.333333333333336
+9,~all,6,spf_qualifier_class_corrected,9,66.66666666666667
+0,SPF + DMARC,128,basic_posture,130,98.46153846153847
+0,SPF only,2,basic_posture,130,1.5384615384615385
+1,SPF + DMARC,71,basic_posture,71,100.0
+2,Neither,83,basic_posture,232,35.775862068965516
+2,SPF + DMARC,1,basic_posture,232,0.43103448275862066
+2,SPF only,148,basic_posture,232,63.793103448275865
+3,DMARC only,17,basic_posture,353,4.81586402266289
+3,SPF + DMARC,336,basic_posture,353,95.1841359773371
+4,SPF + DMARC,92,basic_posture,92,100.0
+5,SPF + DMARC,12,basic_posture,12,100.0
+6,SPF + DMARC,16,basic_posture,16,100.0
+7,SPF only,65,basic_posture,65,100.0
+8,SPF + DMARC,11,basic_posture,12,91.66666666666667
+8,SPF only,1,basic_posture,12,8.333333333333334
+9,SPF + DMARC,2,basic_posture,9,22.22222222222222
+9,SPF only,7,basic_posture,9,77.77777777777777

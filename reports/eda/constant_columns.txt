@@ -1,0 +1,4 @@
+Columns with one unique value in this sample:
+source_bimi_snapshot_aug2026
+source_mta_sts_snapshot_aug2026
+dns_query_count

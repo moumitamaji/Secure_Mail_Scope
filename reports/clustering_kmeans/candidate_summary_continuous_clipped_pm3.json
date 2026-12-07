@@ -1,0 +1,17 @@
+{
+  "feature_variant": "continuous_clipped_pm3",
+  "candidate_k_by_silhouette": 8,
+  "silhouette_score": 0.2518078172716896,
+  "davies_bouldin_index": 1.8345456150830857,
+  "cluster_sizes": {
+    "0": 59,
+    "1": 232,
+    "2": 210,
+    "3": 106,
+    "4": 98,
+    "5": 159,
+    "6": 53,
+    "7": 75
+  },
+  "note": "Provisional candidate selected by highest silhouette only. Review all metrics, cluster sizes, cluster profiles and stability before declaring a final model."
+}

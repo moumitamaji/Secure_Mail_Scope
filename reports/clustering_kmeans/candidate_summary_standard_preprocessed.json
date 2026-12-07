@@ -1,0 +1,17 @@
+{
+  "feature_variant": "standard_preprocessed",
+  "candidate_k_by_silhouette": 8,
+  "silhouette_score": 0.26231073092722007,
+  "davies_bouldin_index": 1.0995734403088873,
+  "cluster_sizes": {
+    "0": 239,
+    "1": 158,
+    "2": 376,
+    "3": 15,
+    "4": 178,
+    "5": 9,
+    "6": 5,
+    "7": 12
+  },
+  "note": "Provisional candidate selected by highest silhouette only. Review all metrics, cluster sizes, cluster profiles and stability before declaring a final model."
+}

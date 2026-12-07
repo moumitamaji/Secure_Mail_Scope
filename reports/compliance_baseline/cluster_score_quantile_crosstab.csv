@@ -1,0 +1,22 @@
+candidate,group,Q1 - lowest score,Q2 - lower-middle,Q3 - upper-middle,Q4 - highest score
+K-Means standard k=8,0,234,0,1,4
+K-Means standard k=8,1,4,39,73,42
+K-Means standard k=8,2,8,101,124,143
+K-Means standard k=8,3,0,2,13,0
+K-Means standard k=8,4,60,55,40,23
+K-Means standard k=8,5,7,1,0,1
+K-Means standard k=8,6,0,2,1,2
+K-Means standard k=8,7,1,1,2,8
+Ward standard k=8,0,67,74,77,48
+Ward standard k=8,1,8,96,117,132
+Ward standard k=8,2,0,4,3,5
+Ward standard k=8,3,0,23,41,28
+Ward standard k=8,4,1,1,2,8
+Ward standard k=8,5,0,2,13,1
+Ward standard k=8,6,231,0,1,0
+Ward standard k=8,7,7,1,0,1
+DBSCAN standard,0,228,0,0,0
+DBSCAN standard,1,7,110,134,149
+DBSCAN standard,2,0,40,6,2
+DBSCAN standard,3,54,0,0,0
+DBSCAN standard,Noise (-1),25,51,114,72

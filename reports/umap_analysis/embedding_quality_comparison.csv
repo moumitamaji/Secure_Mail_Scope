@@ -1,0 +1,4 @@
+embedding,trustworthiness_neighbors,trustworthiness,available
+UMAP,15,0.9669924237380294,True
+PCA,15,0.8651276257531875,True
+t-SNE,15,0.9712959264067823,True
